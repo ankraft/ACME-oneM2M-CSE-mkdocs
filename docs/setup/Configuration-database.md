@@ -22,11 +22,11 @@ These are the general database settings.
 
 These are the settings for the TinyDB database. The *cacheSize* and *writeDelay* settings are only used if the database type is set to *tinydb* (ie. in file-based mode). They have a major impact on the performance of the database.
 
-| Setting    | Description                                                                                  | Default                                                                                        |
-|:-----------|:---------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------|
-| cacheSize  | Cache size in bytes, or 0 to disable caching.                                                | 0                                                                                              |
-| path       | Directory for the database files.                                                            | [${basic.config:baseDirectory}](../setup/Configuration-introduction.md#built-in-settings)/data |
-| writeDelay | Delay in seconds before new data is written to disk to avoid trashing. Must be full seconds. | 1 second                                                                                       |
+| Setting    | Description                                                                                                                                                                                                                                                                                        | Default                                                                                        |
+|:-----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------|
+| cacheSize  | Cache size in bytes, or 0 to disable caching.                                                                                                                                                                                                                                                      | 0                                                                                              |
+| path       | Directory for the database files.                                                                                                                                                                                                                                                                  | [${basic.config:baseDirectory}](../setup/Configuration-introduction.md#built-in-settings)/data |
+| writeDelay | Delay in seconds before new data is written to disk to avoid trashing. Must be full seconds.<br>This setting influences the write performance of the database. Setting it too hight can be useful to reduce disk I/O and SD-cards wear, but may increase the risk of data loss in case of a crash. | 1 second                                                                                       |
 
 
 ## PostgreSQL
