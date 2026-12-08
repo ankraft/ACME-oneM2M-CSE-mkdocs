@@ -83,8 +83,9 @@ These settings are used to configure the CSE's internal request recording.
 
 These settings are used to configure the CSE's startup behavior.
 
-| Setting      | Description                                                                                                                                                            | Default      |
-|:-------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------|
+| Setting           | Description                                                                                                                                                            | Default      |
+|:------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------|
+| configBackupCount | Number of configuration file backups to keep when a configuration file is uploaded via the [management API](Operation-management.md#configuration-backups-and-fallback). If an uploaded file fails to load at startup, the CSE falls back to the newest working backup.<br>A value of 0 disables backups. | 5            |
 | startupDelay | Startup delay in seconds. This is the time the CSE waits before setting itself to the RUNNING state.                                           | 2.0 seconds  |
 | guardDelay   | Startup guard: If the CSE is not in the RUNNING state after this time, then a shutdown is forced.<br>A value of 0 means that no guard is used. | 60.0 seconds |
 

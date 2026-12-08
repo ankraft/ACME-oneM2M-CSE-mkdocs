@@ -86,7 +86,9 @@ The ACME CSE provides the following additional features:
 
 **Remote Configuration**
 
-:	Besides using a local configuration file, the ACME CSE can also use a [Apache Zookeeper](https://zookeeper.apache.org/){target=_new} server to [retrieve its configuration](../setup/Configuration-introduction.md#using-apache-zookeeper-for-configuration).
+:	Besides using a local configuration file, the ACME CSE can also use a [Apache Zookeeper](https://zookeeper.apache.org/){target=_new} server to [retrieve its configuration](../setup/Configuration-introduction.md#using-apache-zookeeper-for-configuration).  
+
+	The configuration file can also be updated via the [management interface](../setup/Operation-management.md), with [automatic backups and fallback](../setup/Operation-management.md#configuration-backups-and-fallback) to the last working configuration.
 
 
 **Script Interpreter**
