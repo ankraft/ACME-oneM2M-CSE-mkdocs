@@ -225,6 +225,8 @@ def init(self) -> None:
 
 The plugin can read configuration settings from the CSE's configuration file during this phase. The [@configure](https://api.acmecse.net/acmecse.helpers.PluginManager.html#configure){target="_new"} decorated method is called during this phase with the `acmecse.runtime.Configuration.Configuration` instance as an argument. This method should raise an exception if required configuration settings are missing or invalid.
 
+Plugin settings should be in their own section of the configuration file that starts with `plugin.`, e.g. `[plugin.MyPlugin]`, so that they are not confused with the CSE's own sections.
+
 The signature of the decorated method is as follows:
 
 ```python title="Example: Plugin Configuration Decorator"
