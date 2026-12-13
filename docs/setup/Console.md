@@ -12,30 +12,38 @@ The console can be accessed via the terminal where the CSE is running.
 The following commands are available:
 
 
-| Key           | Description                                                              |
-|---------------|--------------------------------------------------------------------------|
-| `=`           | Print a separator line to the log                                        |
-| `A`           | About                                                                    |
-| `c`           | Show configuration                                                       |
-| `C`           | Clear the console screen                                                 |
-| `D`           | Delete resource                                                          |
-| `E`           | Export resource tree to *data* directory                                 |
-| `G`, `CTRL-G` | Plot graph once / continously (only for container)                       |
-| `h`, `?`      | This help                                                                |
-| `I`           | Inspect resource and child resources                                     |
-| `i`, `CTRL-K` | Inspect resource once / continously                                      |
-| `k`,          | Catalog of scripts                                                       |
-| `l`           | Toggle screen logging on/off                                             |
-| `L`           | Toggle through log levels                                                |
-| `Q`, `CTRL-C` | Shutdown CSE                                                             |
-| `r`           | Show CSE registrations                                                   |
-| `s`, `CTRLS`  | Show statistics once / continously                                       |
-| `t`           | Show resource tree                                                       |
-| `T`, `CTRL-T` | Show child resource tree once / continously                              |
-| `u`           | Open web UI                                                              |
-| `w`           | Show workers and threads status                                          |
-| `Z`           | Reset and restart the CSE                                                |
-| `#`           | Toggle between the normal console and the [Text UI](../setup/TextUI.md). |
+| Key                 | Description                                                                              |
+|---------------------|------------------------------------------------------------------------------------------|
+| `=`                 | Print a separator line to the log                                                        |
+| `#`                 | Toggle between the normal console and the [Text UI](../setup/TextUI.md)                  |
+| `%`                 | Shut down the CSE for a restart (exit code 82)                                           |
+| `a`                 | Show access rights to a resource                                                         |
+| `A`                 | About                                                                                    |
+| `c`                 | Show configuration                                                                       |
+| `C`                 | Clear the console screen                                                                 |
+| `D`                 | Delete resource                                                                          |
+| `E`                 | Export a resource and its children to the *tmp* directory as *curl* commands             |
+| `CTRL-E`            | Export the instances of a container resource to a CSV file in the *tmp* directory        |
+| `f`                 | Show the requests history for a resource                                                 |
+| `F`                 | Show the whole requests history                                                          |
+| `CTRL-F`            | Clear the requests history                                                               |
+| `G`, `CTRL-G`       | Plot graph once / continuously (only for container)                                      |
+| `h`, `?`, `F1`      | This help                                                                                |
+| `i`, `CTRL-I`       | Inspect resource once / continuously                                                     |
+| `I`                 | Inspect resource and child resources                                                     |
+| `k`                 | Catalog of scripts                                                                       |
+| `l`                 | Toggle screen logging on/off                                                             |
+| `L`                 | Toggle through log levels                                                                |
+| `p`                 | Show plugins and their status                                                            |
+| `Q`, `CTRL-C`       | Shutdown CSE                                                                             |
+| `r`                 | Show CSE registrations                                                                   |
+| `CTRL-R`            | Check and refresh the CSE registrations                                                  |
+| `R`                 | Run script                                                                               |
+| `s`, `CTRL-S`       | Show statistics once / continuously, including the [free storage](../setup/Operation-monitoring.md#storage) |
+| `t`, `CTRL-T`       | Show resource tree once / continuously                                                   |
+| `T`                 | Show child resource tree                                                                 |
+| `u`                 | Open web UI                                                                              |
+| `Z`                 | Reset and restart the CSE. **This removes all resources!**                               |
 
 
 **Example**  
