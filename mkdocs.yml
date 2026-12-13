@@ -175,6 +175,7 @@ nav:
     - 'Operation':
       - 'CSE Management API': 'setup/Operation-management.md'
       - 'Infrastructure Diagrams': 'setup/Operation-diagrams.md'
+      - 'Monitoring': 'setup/Operation-monitoring.md'
       - 'MQTT Broker': 'setup/Operation-mqtt.md'
       - 'Upper Tester': 'setup/Operation-uppertester.md'
     - 'User Interfaces':

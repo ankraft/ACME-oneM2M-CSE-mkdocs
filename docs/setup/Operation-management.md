@@ -286,6 +286,8 @@ curl -X GET http://localhost:8080/__mgmt__/status/plugins
 curl -X GET http://localhost:8080/__mgmt__/status/services
 ```
 
+The CSE status also contains information about the free space of the storage the CSE uses. See [Monitoring](../setup/Operation-monitoring.md#storage) for details.
+
 ### Managing Credentials
 
 ```bash title="Managing Credentials"
