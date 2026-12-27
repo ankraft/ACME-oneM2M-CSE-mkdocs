@@ -23,6 +23,21 @@ The following events are available by default in the ACME CSE and are used inter
 	|:-------------|:-------------|:-------------|:--------------------------------------------------------------------------|
 	| configUpdate | Key<br>Value | Sync         | Triggered when the CSE's configuration value is updated programmatically. |
 
+=== "Backups"
+	| Event Name   | Payload    | Sync / Async | Description                                                                                                        |
+	|:-------------|:-----------|:-------------|:-------------------------------------------------------------------------------------------------------------------|
+	| backupFailed | Dictionary | Async        | Triggered when a backup of the database or the configuration file failed. See the payload table below for details. |
+
+	The payload of the *backupFailed* event is a dictionary with the following fields:
+
+	| Field     | Type    | Description                                                                                                                     |
+	|:----------|:--------|:--------------------------------------------------------------------------------------------------------------------------------|
+	| type      | `str`   | What was backed up: *database* or *configuration*.                                                                              |
+	| occasion  | `str`   | Why the backup was made: *startup*, *periodic*, or *purge* for the database, *upload* or *restore* for the configuration file.  |
+	| directory | `str`   | The absolute path of the backup directory.                                                                                      |
+	| error     | `str`   | The error message.                                                                                                              |
+	| timestamp | `float` | The time of the failure (UTC, as a POSIX timestamp).                                                                            |
+
 === "Logging"
 	| Event Name | Payload     | Sync / Async | Description                                     |
 	|:-----------|:------------|:-------------|:------------------------------------------------|
@@ -235,4 +250,3 @@ class MyHandler():
 	def my_event_handler(self, event: EventData) -> None:
 		Logging.log(f'Event received: {event.name}. Payload: {event.payload}')
 ```
-
