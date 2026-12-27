@@ -47,21 +47,21 @@ brew install pyenv-virtualenv
 
 We can now use *pyenv* and *pyenv-virtualenv*. We start with installing a Python version.
 
-The following command installs *Python 3.11.7* in *pyenv*:
+The following command installs *Python 3.13.2* in *pyenv*:
 
 ```sh title="Install a Python Version"
-pyenv install 3.11.7
+pyenv install 3.13.2
 ```
 
-Since we want to keep the installed base Python version "clean", we will create a new virtual environment from that base version. The following command will create a virtual environment *acme-3.11* that can be used later on:
+Since we want to keep the installed base Python version "clean", we will create a new virtual environment from that base version. The following command will create a virtual environment *acme-3.13* that can be used later on:
 
 ```sh title="Create a Virtual Environment"
-pyenv virtualenv 3.11.7 acme-3.11
+pyenv virtualenv 3.13.2 acme-3.13
 ```
 
 
 We can now enable a virtual environment for the local directory:
 
 ```sh title="Enable a virtual environment for the local directory"
-pyenv local acme-3.11
+pyenv local acme-3.13
 ```

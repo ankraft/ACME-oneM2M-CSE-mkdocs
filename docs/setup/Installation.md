@@ -2,7 +2,7 @@
 
 ## Pre-Requisites
 
-ACME requires **Python 3.11** or newer.  
+ACME requires **Python 3.12** or newer.  
 ACME has **not** been tested with Python 3.14 yet.
 
 Install it with your favorite package manager or as part of a virtual environment.

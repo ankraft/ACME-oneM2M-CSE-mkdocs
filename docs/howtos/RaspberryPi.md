@@ -1,13 +1,65 @@
 # Installing ACME on a Raspberry Pi
 
-Doing installations on a Raspberry Pi, especially on older versions, could be a small challenge, because some of the external Python packages require extra libraries that are not necessarily available on an old Raspberry Pi.
+ACME requires **Python 3.12** or newer. Which steps are necessary on a Raspberry Pi depends on the Python version that comes with the installed Raspberry Pi OS version:
 
-This guide presents the necessary steps to install Python 3.11, the external Python packages and ACME on an older Raspberry Pi 3B with Raspberry Pi OS (32 bit).
+<!-- TODO verify the shipped Python versions before publishing -->
+| Raspberry Pi OS | Based on  | Python version | What to do                                                                                  |
+|:----------------|:----------|:---------------|:--------------------------------------------------------------------------------------------|
+| "Trixie"        | Debian 13 | 3.13           | Use the installed Python in a virtual environment. See [Trixie or newer](#installation-for-raspberry-pi-os-trixie-or-newer). |
+| "Bookworm"      | Debian 12 | 3.11           | The installed Python is too old. Install a newer Python version with *pyenv*. See [Bookworm](#installation-for-raspberry-pi-os-bookworm). |
+| "Bullseye" or older | Debian 11 or older | 3.9 or older | Upgrade the operating system if possible. Otherwise see [older versions](#installation-for-older-raspberry-pi-os-versions). |
 
-## Installation for Raspberry Pi OS "Bookworm" or newer
+You can check the installed Python version with the following command:
 
-Newer Raspberry Pi OS versions come already with a Python 3.11.x version installed. It is still recommended to install [pyenv](https://github.com/pyenv/pyenv)(target=new} or another virtual environment to keep the system installation clean.
+```sh title="Check the Python Version"
+python3 --version
+```
 
+Some of the external Python packages that ACME uses contain native code. If no pre-built package is available for a Raspberry Pi, especially for the 32-bit versions of Raspberry Pi OS, then these packages are built during the installation. This requires some extra system libraries, which are listed in the sections below.
+
+
+## Installation for Raspberry Pi OS "Trixie" or Newer
+
+Raspberry Pi OS "Trixie" comes with Python 3.13, so no other Python version needs to be installed. It is still recommended to install ACME in a virtual environment to keep the system installation clean.
+
+### Installing Extra Libraries
+
+The following command installs the support for virtual environments, and the system libraries that are needed if some of the external Python packages must be built during the installation:
+
+```sh title="Install Extra Libraries"
+sudo apt update
+sudo apt install -y python3-venv libgeos-dev libpq-dev
+```
+
+### Creating a Virtual Environment
+
+The following commands create a virtual environment *acme-venv* in the home directory and activate it:
+
+```sh title="Create and Activate a Virtual Environment"
+python3 -m venv ~/acme-venv
+source ~/acme-venv/bin/activate
+```
+
+The virtual environment must be activated again in every new shell before ACME can be run.
+
+### Next Steps
+
+Continue with the [installation of ACME](../setup/Installation.md) itself.
+
+
+## Installation for Raspberry Pi OS "Bookworm"
+
+Raspberry Pi OS "Bookworm" comes with Python 3.11, which is too old to run ACME. Do **not** replace the system's Python version, because the operating system depends on it. Instead, install a newer Python version with [pyenv](https://github.com/pyenv/pyenv){target=new} in a virtual environment.
+
+### Installing Extra Libraries and Components
+
+*pyenv* builds Python from its source code. This requires a couple of system libraries and tools that must be installed first. Some of them are also needed if some of the external Python packages must be built during the installation.
+
+<!-- TODO verify that all packages are available on Bookworm before publishing -->
+```sh title="Install Extra Libraries and Components"
+sudo apt update
+sudo apt install -y build-essential git curl tk-dev libncurses-dev libreadline-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev libatlas-base-dev libgeos-dev gfortran cmake libpq-dev
+```
 
 ### Installing pyenv
 
@@ -17,69 +69,29 @@ The easiest way to install *pyenv* is to run the automatic installer as describe
 curl https://pyenv.run | bash
 ```
 
-After this installation is finished it is recommended to follow the on-screen instructions to update the *.bashrc* file to always use and initialize the virtual environments.
+After this installation is finished, follow the on-screen instructions to update the *.bashrc* file so that *pyenv* and its virtual environments are always initialized.
 
-### Installing a Different Python Version
+### Installing Python
 
-PyEnv can be used to install a different Python version. This usually requires a couple of system libraries that need to be installed before.
+The following commands install the latest Python 3.13 version and create a virtual environment *acme-3.13* from it:
 
-See also [How to Install pyenv](HowTo-pyenv.md) for further details.
-
-#### Installing Extra Libraries and Components 
-
-```sh title="Install Extra Components and Libraries"
-sudo apt update
-sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev libatlas-base-dev libgeos-dev gfortran git cmake libpq-dev
+```sh title="Install Python and Create a Virtual Environment"
+pyenv install 3.13
+pyenv virtualenv 3.13 acme-3.13
 ```
 
-#### Next Steps
+!!! Warning "This takes time"
+	Building Python on a Raspberry Pi can take a long time, especially on older models like the Raspberry Pi 3B. Make sure that the Raspberry Pi has a sufficient power supply and cooling, and that the installation is not interrupted.
 
-One can now continue with the [installation and activation of a different Python version in the virtual environment](HowTo-pyenv.md) and the [installation of ACME itself](../setup/Installation.md).
+See [How to Install pyenv](HowTo-pyenv.md) for further details, e.g. how to enable the virtual environment for a directory.
+
+### Next Steps
+
+Activate the virtual environment and continue with the [installation of ACME](../setup/Installation.md) itself.
+
 
 ## Installation for older Raspberry Pi OS Versions
 
-This section describes the installation process on older (also 32bit) versions of the Raspberry PI OS (or Raspbian).
+Raspberry Pi OS "Bullseye" and older versions come with a Python version that is much older than the version required by ACME. If possible, upgrade the Raspberry Pi to a current Raspberry Pi OS version and follow the instructions above.
 
-### Installing Python and Tools
-
-First, we need to install a newer Python 3 runtime on our Raspberry Pi.
-
-#### Downloading Python Source
-
-The following download gets the source code from the official Python repository. It could be a newer version of Python as well, of course.
-
-```sh title="Download Python"
-wget https://www.python.org/ftp/python/3.11.4/Python-3.11.4.tgz
-```
-
-#### Installing Extra Libraries and Components
-
-The following commands install the necessary system libraries and other tools to compile Python on the Raspberry Pi. :
-
-```sh title="Install Extra Components and Libraries"
-sudo apt update
-sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev libatlas-base-dev libgeos-dev gfortran git cmake libpq-dev
-```
-
-#### Compile Python
-
-The next step is to unpack and to unpack, configure, make and install the Python runtime.
-
-```sh title="Compile Python"
-tar -xzvf Python-3.11.4.tgz 
-cd Python-3.11.4/
-./configure --enable-optimizations
-sudo make -j 4
-sudo make altinstall
-cd ..
-```
-
-### Install, Configure, and Run ACME
-
-Next, we will install the ACME CSE. 
-
-You can now follow the instructions in the [Installation](../setup/Installation.md) guide to install the ACME CSE on your Raspberry Pi.
-
-
-
- 
+If an upgrade is not possible then follow the instructions for [Raspberry Pi OS "Bookworm"](#installation-for-raspberry-pi-os-bookworm) to install a newer Python version with *pyenv*. Some of the libraries listed there may have different names on older versions, or may not be available at all. In this case, leave them out of the installation command, or look for the corresponding package of the older version.
