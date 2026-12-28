@@ -9,7 +9,7 @@ The CSE implementation successfully passes all the relevant oneM2M test cases fo
 
 ## Release Versions
 
-The ACME CSE supports oneM2M release **1 - 4** and the upcoming release **5** for the supported resource types and functionalities listed below. 
+The ACME CSE supports oneM2M release **1 - 5** for the supported resource types and functionalities listed below. 
 
 ## CSE Types
 
@@ -69,6 +69,13 @@ are not yet fully implemented, and some features are experimental.
 	- `authorizationDecisionResourceIDs` / &lt;authorizationDecision>
 	- `authorizationPolicyResourceIDs`/ &lt;authorizationPolicy>
 	- `authorizationInformationResourceIDs` / &lt;authorizationInformation>
+
+
+**DynamicAuthorizationConsultation (DAC)**
+
+:	First support for dynamic authorization via the DynamicAuthorizationConsultation resource type and the *dynamicAuthorizationConsultationIDs* attribute. This is not yet fully implemented.
+
+	A simple reference implementation of a [Dynamic Authorization Server](../development/tools/DASServer.md) is available for testing.
 
 
 
@@ -381,6 +388,8 @@ The following oneM2M service functionalities are supported.
 
 :	All requests and resources received via the Mca, Mcc and Mcc' reference points are validated.
 
+	Attributes are also validated against the oneM2M release version that is indicated in a request (*releaseVersionIndicator*). Attributes that are not valid for that release version are removed from the requests and responses that are sent by the CSE.
+
 
 **Resource Addressing**
 
@@ -543,3 +552,13 @@ discussed oneM2M functionalities. They are not yet part of the oneM2M standard.
 **Support for DELETE requests for http/1.0**
 
 :	Using [PATCH requests](../setup/Configuration-http.md#general-settings) to emulate DELETE requests for http/1.0 clients.
+
+
+**Container and LocationPolicy under Node**
+
+:	Support for &lt;container> and &lt;locationPolicy> resources as child resources of &lt;node> resources.
+
+
+**External ID Attributes for the CSEBase**
+
+:	The *M2M-Ext-ID* and *Trigger-Recipient-ID* attributes are added to the &lt;CSEBase> resource. These values are needed when creating a &lt;remoteCSE> resource.

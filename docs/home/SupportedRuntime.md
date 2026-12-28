@@ -20,6 +20,9 @@ The following database bindings are supported:
 :	[TinyDB](https://github.com/msiemens/tinydb){target=_new} is a fast and lightweight 
 	document oriented database that is ideal for small installations.
 
+	The database files are written atomically, so that an interrupted write does not damage them. If a database file cannot be written, e.g. because the disk is full, the changes are kept in memory and the write is retried periodically.  
+	The database files can be backed up at startup and periodically, keeping a configurable number of backups. See [Database Settings](../setup/Configuration-database.md#general-settings) for more information.
+
 
 **TinyDB "in-memory"**
 
@@ -45,6 +48,12 @@ The ACME CSE provides the following additional features:
 :	Basic support for *basic* and *bearer* (token) authorization.
 
 
+**HTTP Connection Pooling**
+
+:	Connections for outgoing HTTP requests, e.g. notifications, are kept open and reused for the same peers. This reduces the overhead of repeatedly establishing connections.  
+	See [HTTP Settings](../setup/Configuration-http.md#general-settings) for more information.
+
+
 **HTTP CORS**
 
 :	Support for *Cross-Origin Resource Sharing* to support http(s) redirects.
@@ -66,6 +75,12 @@ The ACME CSE provides the following additional features:
 	See [CSE Management](../setup/Operation-management.md) for more information.
 
 
+**Monitoring**
+
+:	The CSE reports information about its own state, for example the free space of the storage it uses. This information is available in the console and through the management interface.  
+	See [Monitoring](../setup/Operation-monitoring.md) for more information.
+
+
 **Plugin System**
 
 :	A plugin system to extend the functionalities of the CSE with custom plugins. 
@@ -75,6 +90,8 @@ The ACME CSE provides the following additional features:
 	as plugins that use platform-specific dependencies are only loaded on platforms that support them.  
 
 	See [Plugin Overview](../plugins/PluginsOverview.md) for more information about developing plugins for the ACME CSE.  
+
+	Plugins that are contributed by the community are collected in the [ACME CSE Community Plugins repository](https://github.com/ankraft/ACME-oneM2M-CSE-plugins){target=_new}. See [Community-Contributed Plugins](../plugins/PluginCommunityContributed.md) for more information, including how to contribute your own plugins.
 
 	A special type of plugins called *Interceptors* can be used to hook into the CSE's request processing and to, for example, modify requests and responses before they are processed by the CSE or sent to the client. See [Plugin Interceptors](../plugins/PluginInterceptors.md) for more information about Interceptors.
 

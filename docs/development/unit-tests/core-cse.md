@@ -1,6 +1,6 @@
 # Core CSE & Registration
 
-*4 test modules, 70 test cases. [&larr; Back to overview](index.md)*
+*4 test modules, 71 test cases. [&larr; Back to overview](index.md)*
 
 ??? note "`testCSE.py` — CSEBase (&lt;CSE&gt;) resource functionality (8 tests)"
 
@@ -15,7 +15,7 @@
     | 7 | `test_deleteCSEFail` | DELETE the &lt;CSEBase&gt; -> expects OPERATION_NOT_ALLOWED. |
     | 8 | `test_updateCSEFail` | UPDATE the &lt;CSEBase&gt; setting `lbl` -> expects OPERATION_NOT_ALLOWED. |
 
-??? note "`testAE.py` — Application Entity (&lt;AE&gt;) registration, update, deletion, and attribute handling (29 tests)"
+??? note "`testAE.py` — Application Entity (&lt;AE&gt;) registration, update, deletion, and attribute handling (30 tests)"
 
     | # | Test Method | Requests Performed |
     |---|---|---|
@@ -34,20 +34,21 @@
     | 13 | `test_deleteAEByUnknownOriginator` | DELETE the &lt;AE&gt; with an unauthorized originator -> expects ORIGINATOR_HAS_NO_PRIVILEGE. |
     | 14 | `test_deleteAEByAssignedOriginator` | DELETE the &lt;AE&gt; with the correct originator -> expects DELETED. |
     | 15 | `test_createAEWrongCSZ` | CREATE an &lt;AE&gt; with an invalid `csz` (content serialization) value -> expects BAD_REQUEST. |
-    | 16 | `test_createAECSZ` | CREATE an &lt;AE&gt; with valid `csz` values (`application/cbor`, `application/json`) -> expects CREATED. |
-    | 17 | `test_deleteAECSZ` | DELETE the CSZ-configured &lt;AE&gt; -> expects DELETED. |
-    | 18 | `test_createAENoAPI` | CREATE an &lt;AE&gt; missing the mandatory `api` attribute -> expects something other than CREATED. |
-    | 19 | `test_createAEAPIWrongPrefix` | CREATE an &lt;AE&gt; with an `api` value using an unknown prefix character (`X`) -> expects something other than CREATED. |
-    | 20 | `test_createAEAPICorrectR` | CREATE an &lt;AE&gt; with a valid `api` using the 'Registered' (`R`) prefix -> expects CREATED; DELETE it -> expects DELETED. |
-    | 21 | `test_createAEAPICorrectN` | CREATE an &lt;AE&gt; with a valid `api` using the 'Non-Registered' (`N`) prefix -> expects CREATED; DELETE it -> expects DELETED. |
-    | 22 | `test_createAEAPIRVI3LowerCaseR` | CREATE an &lt;AE&gt; with a lower-case `api` prefix under release version 3 (`X-M2M-RVI: 3`) -> expects CREATED (lowercase allowed pre-RVI4); DELETE it -> expects DELETED. |
-    | 23 | `test_createAEAPIRVI4LowerCaseRFail` | Same lower-case `api` prefix but under release version 4 -> expects BAD_REQUEST (lowercase no longer allowed). |
-    | 24 | `test_createAENoOriginator` | CREATE an &lt;AE&gt; with no originator at all -> expects CREATED (CSE auto-assigns one); checks `aei` is present; DELETE it -> expects DELETED. |
-    | 25 | `test_createAEEmptyOriginator` | CREATE an &lt;AE&gt; with an explicitly empty-string originator -> expects CREATED; checks `aei`; DELETE it -> expects DELETED. |
-    | 26 | `test_createAEInvalidRNFail` | CREATE an &lt;AE&gt; with an `rn` containing a disallowed character (`?`) -> expects BAD_REQUEST; CREATE another with a space in `rn` -> expects BAD_REQUEST. |
-    | 27 | `test_createAEWithCreatorFail` | CREATE an &lt;AE&gt; with `cr` explicitly set to `None` -> expects BAD_REQUEST (creator attribute not permitted for AE self-registration). |
-    | 28 | `test_createAEwithWrongM2MExtIDFail` | CREATE an &lt;AE&gt; with `mei` (M2M-EXT-ID) set to `'wrong'` (not in the required `id@domain` format) -> expects BAD_REQUEST. |
-    | 29 | `test_createAEwithM2MExtID` | CREATE an &lt;AE&gt; with a valid `mei='id@example.com'` -> expects CREATED; checks `aei` assigned and `mei` matches; DELETE the &lt;AE&gt; -> expects DELETED. |
+    | 16 | `test_createAEWrongCSZMediaFormat` | CREATE an &lt;AE&gt; with `csz` set to a media type (`application/json`) instead of a serialization value (`json`, `xml`, `cbor`) -> expects BAD_REQUEST. |
+    | 17 | `test_createAECSZ` | CREATE an &lt;AE&gt; with valid `csz` values (`application/cbor`, `application/json`) -> expects CREATED. |
+    | 18 | `test_deleteAECSZ` | DELETE the CSZ-configured &lt;AE&gt; -> expects DELETED. |
+    | 19 | `test_createAENoAPI` | CREATE an &lt;AE&gt; missing the mandatory `api` attribute -> expects something other than CREATED. |
+    | 20 | `test_createAEAPIWrongPrefix` | CREATE an &lt;AE&gt; with an `api` value using an unknown prefix character (`X`) -> expects something other than CREATED. |
+    | 21 | `test_createAEAPICorrectR` | CREATE an &lt;AE&gt; with a valid `api` using the 'Registered' (`R`) prefix -> expects CREATED; DELETE it -> expects DELETED. |
+    | 22 | `test_createAEAPICorrectN` | CREATE an &lt;AE&gt; with a valid `api` using the 'Non-Registered' (`N`) prefix -> expects CREATED; DELETE it -> expects DELETED. |
+    | 23 | `test_createAEAPIRVI3LowerCaseR` | CREATE an &lt;AE&gt; with a lower-case `api` prefix under release version 3 (`X-M2M-RVI: 3`) -> expects CREATED (lowercase allowed pre-RVI4); DELETE it -> expects DELETED. |
+    | 24 | `test_createAEAPIRVI4LowerCaseRFail` | Same lower-case `api` prefix but under release version 4 -> expects BAD_REQUEST (lowercase no longer allowed). |
+    | 25 | `test_createAENoOriginator` | CREATE an &lt;AE&gt; with no originator at all -> expects CREATED (CSE auto-assigns one); checks `aei` is present; DELETE it -> expects DELETED. |
+    | 26 | `test_createAEEmptyOriginator` | CREATE an &lt;AE&gt; with an explicitly empty-string originator -> expects CREATED; checks `aei`; DELETE it -> expects DELETED. |
+    | 27 | `test_createAEInvalidRNFail` | CREATE an &lt;AE&gt; with an `rn` containing a disallowed character (`?`) -> expects BAD_REQUEST; CREATE another with a space in `rn` -> expects BAD_REQUEST. |
+    | 28 | `test_createAEWithCreatorFail` | CREATE an &lt;AE&gt; with `cr` explicitly set to `None` -> expects BAD_REQUEST (creator attribute not permitted for AE self-registration). |
+    | 29 | `test_createAEwithWrongM2MExtIDFail` | CREATE an &lt;AE&gt; with `mei` (M2M-EXT-ID) set to `'wrong'` (not in the required `id@domain` format) -> expects BAD_REQUEST. |
+    | 30 | `test_createAEwithM2MExtID` | CREATE an &lt;AE&gt; with a valid `mei='id@example.com'` -> expects CREATED; checks `aei` assigned and `mei` matches; DELETE the &lt;AE&gt; -> expects DELETED. |
 
 ??? note "`testRequests.py` — General request handling, headers, and response codes (17 tests)"
 

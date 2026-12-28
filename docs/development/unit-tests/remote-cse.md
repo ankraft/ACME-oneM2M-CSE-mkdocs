@@ -1,6 +1,6 @@
 # Remote CSE / Inter-CSE
 
-*5 test modules, 58 test cases. [&larr; Back to overview](index.md)*
+*6 test modules, 67 test cases. [&larr; Back to overview](index.md)*
 
 ??? note "`testRemote.py` — Remote CSE registration functionality (skipped if no remote CSE configured) (8 tests)"
 
@@ -15,6 +15,26 @@
     | 7 | `test_transferDiscoverOnRemoteCSE` | RETRIEVE a discovery query (`fu`/`drt` query params) on the remote CSE via the transfer (`~`) addressing scheme, using the remote CSE's own originator -> expects OK; checks the returned `uril` is a non-empty list whose entries are all prefixed with the remote CSE-ID. |
     | 8 | `test_transferDiscoverOnRemoteCSEWithLocalOriginatorFail` | RETRIEVE the same discovery query via the transfer addressing scheme but with the local originator -> expects OK, but checks the returned `uril` list is empty (no matching/authorized results). |
 
+??? note "`testRemote_ACP.py` — Announced &lt;ACP&gt; resources, and referencing an &lt;ACP&gt; hosted on a remote CSE via `acpi` (skipped if no remote CSE configured) (15 tests)"
+
+    | # | Test Method | Requests Performed |
+    |---|---|---|
+    | 1 | `test_createAnnouncedACP` | CREATE an &lt;ACP&gt; with `at` -> expects CREATED; checks `at` has 1 entry and `aa` absent. |
+    | 2 | `test_retrieveAnnouncedACPwithWrongOriginator` | RETRIEVE the announced &lt;ACPAnnc&gt; with an unauthorized originator -> expects ORIGINATOR_HAS_NO_PRIVILEGE. |
+    | 3 | `test_retrieveAnnouncedACP` | RETRIEVE the announced &lt;ACPAnnc&gt; with an unrelated originator -> expects ORIGINATOR_HAS_NO_PRIVILEGE; RETRIEVE again using the authorized originator in SP-relative form -> expects OK, checks `ty=ACPAnnc`, timestamps, `pi`, `lnk`, `pv`/`pvs` (mandatory-announced attributes). |
+    | 4 | `test_retrieveAnnouncedACPwithCSERelativeOriginatorFail` | RETRIEVE the announced &lt;ACPAnnc&gt; using a bare CSE-relative (non-prefixed) originator -> expects ORIGINATOR_HAS_NO_PRIVILEGE. |
+    | 5 | `test_retrieveAnnouncedACPwithCSI` | RETRIEVE the announced &lt;ACPAnnc&gt; using the remote CSE's own CSE-ID as originator -> expects OK. |
+    | 6 | `test_deleteAnnounceACP` | DELETE the original &lt;ACP&gt; -> expects DELETED; RETRIEVE the announced copy -> expects NOT_FOUND. |
+    | 7 | `test_createCNTwithRemoteAcpi` | CREATE a &lt;CNT&gt; under a local &lt;AE&gt; with `acpi` referencing (SP-relative) a remote &lt;ACP&gt; that has two rules: CREATE for one originator, UPDATE for another -> expects CREATED; checks `acpi`. |
+    | 8 | `test_remoteAcpFirstRuleGrantsFirstOriginator` | CREATE a child &lt;CNT&gt; as the first originator (the remote &lt;ACP&gt;'s first rule grants CREATE) -> expects CREATED. |
+    | 9 | `test_remoteAcpFirstRuleDeniesDisallowedOperationFail` | UPDATE the &lt;CNT&gt; as the first originator (its rule only grants CREATE) -> expects ORIGINATOR_HAS_NO_PRIVILEGE. |
+    | 10 | `test_remoteAcpSecondRuleGrantsSecondOriginatorDespiteEarlierNonMatch` | UPDATE the &lt;CNT&gt; as the second originator (the second rule grants UPDATE, although the first rule does not match) -> expects UPDATED; checks `lbl`. |
+    | 11 | `test_remoteAcpSecondRuleDeniesDisallowedOperationFail` | CREATE a child &lt;CNT&gt; as the second originator (its rule only grants UPDATE) -> expects ORIGINATOR_HAS_NO_PRIVILEGE. |
+    | 12 | `test_createCNTwithBareRemoteAcpiRiFail` | CREATE a &lt;CNT&gt; with `acpi` set to the bare (CSE-relative) resource ID of the remote &lt;ACP&gt;, which is resolved on the local CSE and not found -> expects BAD_REQUEST. |
+    | 13 | `test_createCNTwithRemoteAcpiWildcardAcp` | CREATE a second &lt;CNT&gt; with `acpi` referencing a remote &lt;ACP&gt; with wildcard rules, one SP-relative (`<remote CSE-ID>/CwildSP*`) and one CSE-relative (`CwildCSE*`) -> expects CREATED. |
+    | 14 | `test_remoteAcpSPRelativeWildcardGrantsAccess` | RETRIEVE the second &lt;CNT&gt; with an SP-relative originator of the remote CSE that matches the SP-relative wildcard rule -> expects OK. |
+    | 15 | `test_remoteAcpCSERelativeWildcardGrantsAccess` | RETRIEVE the second &lt;CNT&gt; with an originator of the remote CSE that matches the CSE-relative wildcard rule (wildcards are interpreted relative to the CSE hosting the &lt;ACP&gt;) -> expects OK. |
+
 ??? note "`testRemote_AE.py` — Registration of S-type (globally unique) &lt;AE&gt;-IDs across CSEs (4 tests)"
 
     | # | Test Method | Requests Performed |
@@ -24,7 +44,7 @@
     | 3 | `test_reregisterAEwithSonCSE` | CREATE (register) an &lt;AE&gt; on the local CSE using the same `S...` AE-ID (originally assigned by the remote CSE) as originator -> expects CREATED; checks the AE-ID is unchanged; RETRIEVE the announced &lt;AEAnnc&gt; on the local CSE -> expects OK, checks `aei`/`lnk`. |
     | 4 | `test_unregisterAEwithSonRemote` | DELETE the &lt;AE&gt; on the remote CSE using its `S...` originator -> expects DELETED; RETRIEVE the announced &lt;AEAnnc&gt; on the local CSE -> expects OK, checks `lnk` is now `INACTIVE`. |
 
-??? note "`testRemote_Annc.py` — Resource announcement to a remote CSE (43 tests)"
+??? note "`testRemote_Annc.py` — Resource announcement to a remote CSE (37 tests)"
 
     | # | Test Method | Requests Performed |
     |---|---|---|
@@ -57,20 +77,14 @@
     | 27 | `test_addMgmtObjCSItoAT` | UPDATE the &lt;BAT&gt; re-adding `at=[REMOTECSEID]` (re-announce) -> expects UPDATED, checks `at` has 1 entry; RETRIEVE the new announced copy -> expects OK. |
     | 28 | `test_removeMgmtObjAT` | UPDATE the &lt;BAT&gt; setting `at=None` again -> expects UPDATED, checks `at` absent; RETRIEVE the announced copy -> expects NOT_FOUND. |
     | 29 | `test_deleteAnnounceNode` | DELETE the &lt;NOD&gt; -> expects DELETED; RETRIEVE the announced &lt;NODAnnc&gt; -> expects NOT_FOUND; RETRIEVE the announced &lt;BATAnnc&gt; (already cascaded with its parent) -> expects NOT_FOUND. |
-    | 30 | `test_createAnnouncedACP` | CREATE an &lt;ACP&gt; with `at` -> expects CREATED; checks `at` has 1 entry and `aa` absent. |
-    | 31 | `test_retrieveAnnouncedACPwithCSERelativeOriginatorFail` | RETRIEVE the announced &lt;ACPAnnc&gt; using a bare CSE-relative (non-prefixed) originator -> expects ORIGINATOR_HAS_NO_PRIVILEGE. |
-    | 32 | `test_retrieveAnnouncedACP` | RETRIEVE the announced &lt;ACPAnnc&gt; with an unrelated originator -> expects ORIGINATOR_HAS_NO_PRIVILEGE; RETRIEVE again using a CSE-relative authorized originator -> expects OK, checks `ty=ACPAnnc`, timestamps, `pi`, `lnk`, `pv`/`pvs` (mandatory-announced attributes). |
-    | 33 | `test_retrieveAnnouncedACPwithWrongOriginator` | RETRIEVE the announced &lt;ACPAnnc&gt; with an unauthorized originator -> expects ORIGINATOR_HAS_NO_PRIVILEGE. |
-    | 34 | `test_retrieveAnnouncedACPwithCSI` | RETRIEVE the announced &lt;ACPAnnc&gt; using the remote CSE's own CSE-ID as originator -> expects OK. |
-    | 35 | `test_deleteAnnounceACP` | DELETE the original &lt;ACP&gt; -> expects DELETED; RETRIEVE the announced copy -> expects NOT_FOUND. |
-    | 36 | `test_createAnnouncedCNTSynced` | CREATE a &lt;CNT&gt; with `at`, `aa=['mni']`, and `ast=BI_DIRECTIONAL` (bidirectional sync) -> expects CREATED; checks `at` has 1 entry. |
-    | 37 | `test_updateRemoteCNT` | UPDATE the local &lt;CNT&gt; setting `lbl` and `mni=20` -> expects UPDATED; checks `lbl` and `mni` reflect the change. |
-    | 38 | `test_deleteAnnouncedCNTSynced` | DELETE the &lt;CNT&gt; -> expects DELETED; RETRIEVE the announced copy -> expects NOT_FOUND. |
-    | 39 | `test_announceToHostingCSE` | CREATE a &lt;CNT&gt; announcing to its own hosting CSE (`at=[CSEID]`, self-announcement) -> expects CREATED; checks `at`; RETRIEVE the locally-announced shadow resource -> expects OK; UPDATE the original &lt;CNT&gt;'s `lbl` -> expects UPDATED, checks 2 labels now present; RETRIEVE the locally announced copy -> expects OK, checks `lbl` has 2 entries too. |
-    | 40 | `test_unannounceFromHostingCSE` | DELETE the self-announced &lt;CNT&gt; -> expects DELETED. |
-    | 41 | `test_announceAEwithIdentifierAttributes` | CREATE an &lt;AE&gt; with `aa=['aei']` (announcing an identifier attribute) -> expects CREATED; DELETE it -> expects DELETED. |
-    | 42 | `test_announceFCNT` | CREATE an &lt;AE&gt; -> expects CREATED; CREATE a &lt;FCNT&gt; (`cod:tempe`) with `aa=['curT0']` and `at` -> expects CREATED, checks `at`; RETRIEVE the announced &lt;FCNTAnnc&gt; -> expects OK, checks `curT0` propagated; DELETE the &lt;FCNT&gt; and the &lt;AE&gt; -> each expects DELETED. |
-    | 43 | `test_announceFCNTUpdate` | CREATE an &lt;AE&gt; -> expects CREATED; CREATE a &lt;FCNT&gt; with `aa=['curT0']`, `at`, and both `curT0`/`tarTe` -> expects CREATED; RETRIEVE the announced copy -> expects OK, checks `curT0` present but `tarTe` absent (not yet announced); UPDATE the &lt;FCNT&gt; to add `tarTe` to `aa` -> expects UPDATED; RETRIEVE the announced copy again -> expects OK, checks both `curT0` and `tarTe` now present; DELETE the &lt;FCNT&gt; and &lt;AE&gt; -> each expects DELETED. |
+    | 30 | `test_createAnnouncedCNTSynced` | CREATE a &lt;CNT&gt; with `at`, `aa=['mni']`, and `ast=BI_DIRECTIONAL` (bidirectional sync) -> expects CREATED; checks `at` has 1 entry. |
+    | 31 | `test_updateRemoteCNT` | UPDATE the local &lt;CNT&gt; setting `lbl` and `mni=20` -> expects UPDATED; checks `lbl` and `mni` reflect the change. |
+    | 32 | `test_deleteAnnouncedCNTSynced` | DELETE the &lt;CNT&gt; -> expects DELETED; RETRIEVE the announced copy -> expects NOT_FOUND. |
+    | 33 | `test_announceToHostingCSE` | CREATE a &lt;CNT&gt; announcing to its own hosting CSE (`at=[CSEID]`, self-announcement) -> expects CREATED; checks `at`; RETRIEVE the locally-announced shadow resource -> expects OK; UPDATE the original &lt;CNT&gt;'s `lbl` -> expects UPDATED, checks 2 labels now present; RETRIEVE the locally announced copy -> expects OK, checks `lbl` has 2 entries too. |
+    | 34 | `test_unannounceFromHostingCSE` | DELETE the self-announced &lt;CNT&gt; -> expects DELETED. |
+    | 35 | `test_announceAEwithIdentifierAttributes` | CREATE an &lt;AE&gt; with `aa=['aei']` (announcing an identifier attribute) -> expects CREATED; DELETE it -> expects DELETED. |
+    | 36 | `test_announceFCNT` | CREATE an &lt;AE&gt; -> expects CREATED; CREATE a &lt;FCNT&gt; (`cod:tempe`) with `aa=['curT0']` and `at` -> expects CREATED, checks `at`; RETRIEVE the announced &lt;FCNTAnnc&gt; -> expects OK, checks `curT0` propagated; DELETE the &lt;FCNT&gt; and the &lt;AE&gt; -> each expects DELETED. |
+    | 37 | `test_announceFCNTUpdate` | CREATE an &lt;AE&gt; -> expects CREATED; CREATE a &lt;FCNT&gt; with `aa=['curT0']`, `at`, and both `curT0`/`tarTe` -> expects CREATED; RETRIEVE the announced copy -> expects OK, checks `curT0` present but `tarTe` absent (not yet announced); UPDATE the &lt;FCNT&gt; to add `tarTe` to `aa` -> expects UPDATED; RETRIEVE the announced copy again -> expects OK, checks both `curT0` and `tarTe` now present; DELETE the &lt;FCNT&gt; and &lt;AE&gt; -> each expects DELETED. |
 
 ??? note "`testRemote_GRP.py` — Group announcement/fanOut to a remote CSE (2 tests)"
 
@@ -79,7 +93,7 @@
     | 1 | `test_createGrp` | CREATE a &lt;GRP&gt; under the local &lt;AE&gt;, originator set to the local CSE-ID, with `mid` containing both the local CSEBase and the remote CSR -> expects CREATED; checks the returned `mid` list contains exactly those two members. |
     | 2 | `test_retrieveFOPT` | RETRIEVE the group's fanOutPoint (`&lt;GRP&gt;/fopt`) with the CSE-ID as originator -> expects OK; verifies the aggregated response contains exactly 2 results (one from the local CSEBase, one from the remote CSR), each with the matching CSE-ID. |
 
-??? note "`testRemote_Requests.py` — Various requests routed to/through a remote CSE (1 tests)"
+??? note "`testRemote_Requests.py` — Various requests routed to/through a remote CSE (1 test)"
 
     | # | Test Method | Requests Performed |
     |---|---|---|

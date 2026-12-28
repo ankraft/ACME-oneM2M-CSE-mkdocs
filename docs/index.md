@@ -7,7 +7,7 @@ hide:
 # ACME oneM2M CSE
 </div>
 <div style="display:flex;justify-content:center;align-items:center;" markdown>
-v2026.05.3
+v2026.12
 </div>
 <figure markdown="1">
 ![](images/title.png){.off-glb style="height:60%;width:60%"}
@@ -44,25 +44,29 @@ It is an easy to install, run and extensible oneM2M CSE for educational purposes
     ---
 
 	This compliant oneM2M Common Services Entity (CSE) implements a growing subset of the [oneM2M standard](home/oneM2M-introduction.md).
-	This includes many ressource types, functionalities, and protocols.
+	This includes many resource types, functionalities, and protocols.
 	<br/>
 	<br/>
 
     [:octicons-arrow-right-24: Supported Features](home/Supported.md)
 
--   :material-language-python:{ .lg .middle } **It's just Python**
+-   :material-language-python:{ .lg .middle } **It's just Python and extensible**
 
     ---
 
 	The intention is to provide an easy to install and use, extensible, and maintainable oneM2M CSE.
+	Add new functionality with your own plugins, or use the plugins that are contributed by the community.
 
-    [:octicons-arrow-right-24: Development Documentation](development/Overview.md)&nbsp;&nbsp;&nbsp;&nbsp; [:octicons-arrow-right-24: HowTos](howtos/HowTos.md) &nbsp;&nbsp;&nbsp;&nbsp;[:octicons-arrow-right-24: FAQ](help/FAQ.md)
+    [:octicons-arrow-right-24: Development](development/Overview.md)&nbsp;&nbsp;&nbsp;&nbsp; [:octicons-arrow-right-24: Plugins](plugins/PluginsOverview.md) &nbsp;&nbsp;&nbsp;&nbsp; [:octicons-arrow-right-24: Community](plugins/PluginCommunityContributed.md)
 	
 -   :material-scale-balance:{ .lg .middle } **Open Source | BSD 3-Clause**
 
     ---
 
-    The ACME oneM2M CSE is an open source project licensed under the BSD 3-Clause license. 
+    The ACME oneM2M CSE is an open source project licensed under the BSD 3-Clause license.
+	<br/> 
+	<br/>
+	<br/>
 
     [:octicons-arrow-right-24: ACME CSE @ GitHub](https://github.com/ankraft/ACME-oneM2M-CSE){target=_new} &nbsp;&nbsp;&nbsp;&nbsp; [:octicons-arrow-right-24: License](home/License.md)
 

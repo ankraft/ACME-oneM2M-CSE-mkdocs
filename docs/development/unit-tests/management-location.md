@@ -1,6 +1,6 @@
 # Management, Location, Scheduling & Policies
 
-*10 test modules, 266 test cases. [&larr; Back to overview](index.md)*
+*7 test modules, 260 test cases. [&larr; Back to overview](index.md)*
 
 ??? note "`testMgmtObj.py` — All &lt;mgmtObj&gt; specializations (FWR, SWR, MEM, ANI, ANDI, BAT, DVI, DVC, RBO, EVL, NYCFC, etc.) (102 tests)"
 
@@ -249,7 +249,7 @@
     | 16 | `test_testManualLeavingEvent` | Same location-update sequence with `gec=2` (leaving) -> checks the leaving event fires only on the inside->outside transition and not otherwise; DELETE the &lt;LCP&gt; -> expects DELETED. |
     | 17 | `test_testManualEnteringEvent` | Same location-update sequence with `gec=1` (entering) -> checks the entering event fires only on the outside->inside transition and not otherwise; DELETE the &lt;LCP&gt; -> expects DELETED. |
 
-??? note "`testSCH.py` — Schedule (&lt;SCH&gt;) resource functionality (22 tests)"
+??? note "`testSCH.py` — Schedule (&lt;SCH&gt;) resource functionality (33 tests)"
 
     | # | Test Method | Requests Performed |
     |---|---|---|
@@ -267,14 +267,25 @@
     | 12 | `test_createSCHunderCB` | CREATE a &lt;SCH&gt; directly under &lt;CSEBase&gt; -> expects CREATED; DELETE it -> expects DELETED. |
     | 13 | `test_createSCHunderCBTwiceFail` | CREATE a &lt;SCH&gt; under &lt;CSEBase&gt; -> expects CREATED; CREATE a 2nd one under the same parent -> expects BAD_REQUEST (only one schedule allowed); DELETE the first -> expects DELETED. |
     | 14 | `test_createSCHunderNOD` | CREATE a &lt;SCH&gt; under &lt;NOD&gt; -> expects CREATED; DELETE it -> expects DELETED. |
-    | 15 | `test_testSCHunderSUBinsideSchedule` | CREATE a &lt;SUB&gt; -> expects CREATED; CREATE a &lt;SCH&gt; under it with a schedule window starting soon -> expects CREATED; UPDATE the &lt;AE&gt; to trigger a notification -> expects UPDATED; checks a notification IS received once inside the scheduled window; DELETE the &lt;SUB&gt; -> expects DELETED. |
-    | 16 | `test_testSCHunderSUBoutsideSchedule` | Same setup but the schedule window starts later (outside the immediate check window) -> UPDATE the &lt;AE&gt; -> expects UPDATED; checks NO notification is received yet; DELETE the &lt;SUB&gt; -> expects DELETED. |
-    | 17 | `test_testSCHunderSUBoutsideScheduleImmediate` | Same out-of-window schedule but the &lt;SUB&gt; has `nec=2` (immediate notification, bypassing schedule) -> UPDATE the &lt;AE&gt; -> expects UPDATED; checks a notification IS received immediately despite being outside the schedule; DELETE the &lt;SUB&gt; -> expects DELETED. |
-    | 18 | `test_testSCHunderSUBWithOMinsideSchedule` | CREATE a &lt;SUB&gt; with an `om` (operationMonitor) on RETRIEVE -> expects CREATED; CREATE a &lt;SCH&gt; with an immediate window -> expects CREATED; RETRIEVE the &lt;AE&gt; (the monitored operation) -> expects OK; checks a notification is received inside the schedule; DELETE the &lt;SUB&gt; -> expects DELETED. |
-    | 19 | `test_testSCHunderSUBWithOMoutsideSchedule` | Same operationMonitor &lt;SUB&gt; but with a later schedule window -> RETRIEVE the &lt;AE&gt; -> expects OK; checks NO notification yet; DELETE the &lt;SUB&gt; -> expects DELETED. |
-    | 20 | `test_testSCHunderSUBWithOMoutsideScheduleImmediate` | Same as above but `nec=2` (immediate) on the &lt;SUB&gt; -> RETRIEVE the &lt;AE&gt; -> expects OK; checks a notification IS received immediately despite the later schedule; DELETE the &lt;SUB&gt; -> expects DELETED. |
-    | 21 | `test_testSCHunderCRSinsideSchedule` | CREATE a &lt;CRS&gt; (cross-resource subscription monitoring the &lt;AE&gt;) -> expects CREATED; CREATE a &lt;SCH&gt; under it with an immediate window -> expects CREATED; UPDATE the &lt;AE&gt; to trigger evaluation -> expects UPDATED; checks a notification IS received inside the window; DELETE the &lt;CRS&gt; -> expects DELETED. |
-    | 22 | `test_testSCHunderCRSoutsideScheduleFail` | Same &lt;CRS&gt; setup but the &lt;SCH&gt; window starts later -> UPDATE the &lt;AE&gt; -> expects UPDATED; checks NO notification is received (outside the schedule); DELETE the &lt;CRS&gt; -> expects DELETED. |
+    | 15 | `test_createSCHInvalidSCETooManyFieldsFail` | CREATE a &lt;SCH&gt; with an `sce` cron pattern of 8 instead of 7 fields -> expects BAD_REQUEST. |
+    | 16 | `test_createSCHInvalidSCEEmptyFail` | CREATE a &lt;SCH&gt; with an empty `sce` cron pattern -> expects BAD_REQUEST. |
+    | 17 | `test_createSCHInvalidSCEElementFail` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with a non-numeric element (`x`) -> expects BAD_REQUEST. |
+    | 18 | `test_createSCHInvalidSCERangeFail` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with an incomplete range (`8-`) -> expects BAD_REQUEST. |
+    | 19 | `test_createSCHInvalidSCEOutOfRangeFail` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with an hour out of range (`25`) -> expects BAD_REQUEST. |
+    | 20 | `test_createSCHValidSCEYearStep` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with a step in the year field (`*/2`) -> expects CREATED. |
+    | 21 | `test_createSCHValidSCEYearRangeStep` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with a year range with a step (`2020-2030/2`) -> expects CREATED. |
+    | 22 | `test_createSCHValidSCEYearList` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with a list of years (`2025,2026,2030`) -> expects CREATED. |
+    | 23 | `test_createSCHValidSCEYearDigits` | CREATE a &lt;SCH&gt; with `sce` cron patterns with years of 1, 2, 4, and 5 digits -> expects CREATED. |
+    | 24 | `test_createSCHInvalidSCEYearLeadingZeroFail` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with a year with a leading zero (`0099`) -> expects BAD_REQUEST. |
+    | 25 | `test_createSCHInvalidSCEYearZeroFail` | CREATE a &lt;SCH&gt; with an `sce` cron pattern with the year `0` -> expects BAD_REQUEST. |
+    | 26 | `test_testSCHunderSUBinsideSchedule` | CREATE a &lt;SUB&gt; -> expects CREATED; CREATE a &lt;SCH&gt; under it with a schedule window starting soon -> expects CREATED; UPDATE the &lt;AE&gt; to trigger a notification -> expects UPDATED; checks a notification IS received once inside the scheduled window; DELETE the &lt;SUB&gt; -> expects DELETED. |
+    | 27 | `test_testSCHunderSUBoutsideSchedule` | Same setup but the schedule window starts later (outside the immediate check window) -> UPDATE the &lt;AE&gt; -> expects UPDATED; checks NO notification is received yet; DELETE the &lt;SUB&gt; -> expects DELETED. |
+    | 28 | `test_testSCHunderSUBoutsideScheduleImmediate` | Same out-of-window schedule but the &lt;SUB&gt; has `nec=2` (immediate notification, bypassing schedule) -> UPDATE the &lt;AE&gt; -> expects UPDATED; checks a notification IS received immediately despite being outside the schedule; DELETE the &lt;SUB&gt; -> expects DELETED. |
+    | 29 | `test_testSCHunderSUBWithOMinsideSchedule` | CREATE a &lt;SUB&gt; with an `om` (operationMonitor) on RETRIEVE -> expects CREATED; CREATE a &lt;SCH&gt; with an immediate window -> expects CREATED; RETRIEVE the &lt;AE&gt; (the monitored operation) -> expects OK; checks a notification is received inside the schedule; DELETE the &lt;SUB&gt; -> expects DELETED. |
+    | 30 | `test_testSCHunderSUBWithOMoutsideSchedule` | Same operationMonitor &lt;SUB&gt; but with a later schedule window -> RETRIEVE the &lt;AE&gt; -> expects OK; checks NO notification yet; DELETE the &lt;SUB&gt; -> expects DELETED. |
+    | 31 | `test_testSCHunderSUBWithOMoutsideScheduleImmediate` | Same as above but `nec=2` (immediate) on the &lt;SUB&gt; -> RETRIEVE the &lt;AE&gt; -> expects OK; checks a notification IS received immediately despite the later schedule; DELETE the &lt;SUB&gt; -> expects DELETED. |
+    | 32 | `test_testSCHunderCRSinsideSchedule` | CREATE a &lt;CRS&gt; (cross-resource subscription monitoring the &lt;AE&gt;) -> expects CREATED; CREATE a &lt;SCH&gt; under it with an immediate window -> expects CREATED; UPDATE the &lt;AE&gt; to trigger evaluation -> expects UPDATED; checks a notification IS received inside the window; DELETE the &lt;CRS&gt; -> expects DELETED. |
+    | 33 | `test_testSCHunderCRSoutsideScheduleFail` | Same &lt;CRS&gt; setup but the &lt;SCH&gt; window starts later -> UPDATE the &lt;AE&gt; -> expects UPDATED; checks NO notification is received (outside the schedule); DELETE the &lt;CRS&gt; -> expects DELETED. |
 
 ??? note "`testPDR.py` — PolicyDeletionRules resource functionality (5 tests)"
 
@@ -285,35 +296,3 @@
     | 3 | `test_updatePDR` | UPDATE the &lt;PDR&gt; setting `lbl` -> expects UPDATED; checks the returned `lbl` matches. |
     | 4 | `test_deletePDR` | DELETE the &lt;PDR&gt; -> expects DELETED. |
     | 5 | `test_createTooManyPDRsFail` | CREATE 2 additional &lt;PDR&gt;s under the &lt;NTP&gt; in a loop -> each expects CREATED; CREATE a 3rd &lt;PDR&gt; -> expects CONFLICT (exceeds the maximum allowed PDRs per NTP); DELETE the 2 created &lt;PDR&gt;s -> each expects DELETED. |
-
-??? note "`testPRMR_STTE.py` — ProcessManagement (&lt;PRMR&gt;) resource lifecycle (5 tests)"
-
-    | # | Test Method | Requests Performed |
-    |---|---|---|
-    | 1 | `test_createPRMR` | CREATE a &lt;PRMR&gt; under the &lt;AE&gt; -> expects CREATED; checks default `prst=Disabled`, `prct=Disable`, and `cust`/`atcos`/`encos`/`inst` all absent. |
-    | 2 | `test_retrievePRMR` | RETRIEVE the &lt;PRMR&gt; -> expects OK; checks the same default `prst`/`prct` and absent attributes as on creation. |
-    | 3 | `test_deletePRMR` | DELETE the &lt;PRMR&gt; -> expects DELETED. |
-    | 4 | `test_updatePRMRInstUnknownResourceFail` | CREATE a &lt;PRMR&gt;; UPDATE it setting `inst` to a reference to an unknown resource -> expects INVALID_PROCESS_CONFIGURATION; DELETE the &lt;PRMR&gt; -> expects DELETED. |
-    | 5 | `test_PRMRdisableDisabledFail` | UPDATE an already-disabled &lt;PRMR&gt; setting `prct=Disable` again -> expects OPERATION_NOT_ALLOWED. |
-
-??? note "`testSTTE.py` — State (&lt;STTE&gt;) resource lifecycle under a &lt;PRMR&gt; (4 tests)"
-
-    | # | Test Method | Requests Performed |
-    |---|---|---|
-    | 1 | `test_createSTTE` | CREATE a &lt;STTE&gt; under a &lt;PRMR&gt; -> expects CREATED. |
-    | 2 | `test_retrieveSTTE` | RETRIEVE the &lt;STTE&gt; -> expects OK. |
-    | 3 | `test_deleteSTTE` | DELETE the &lt;STTE&gt; -> expects DELETED. |
-    | 4 | `test_updateSTTEParentNotDisabledFail` | CREATE a &lt;STTE&gt; under the &lt;PRMR&gt;; UPDATE the parent &lt;PRMR&gt; setting `prct=Enable` -> expects UPDATED; UPDATE the &lt;STTE&gt;'s `lbl` while its parent &lt;PRMR&gt; is enabled (not disabled) -> expects OPERATION_NOT_ALLOWED; DELETE the &lt;STTE&gt; -> expects DELETED. |
-
-??? note "`testPRP.py` — PrimitiveProfile (&lt;PRP&gt;) validation (8 tests)"
-
-    | # | Test Method | Requests Performed |
-    |---|---|---|
-    | 1 | `test_createPRPmissingIDLFail` | CREATE a &lt;PRP&gt; under &lt;CSEBase&gt; with `adds`/`dels` but missing the mandatory `idl` attribute -> expects BAD_REQUEST. |
-    | 2 | `test_createPRPwithOverlappingAddsDelsFail` | CREATE a &lt;PRP&gt; whose `adds` and `dels` both reference the same attribute (`lbl`) -> expects BAD_REQUEST. |
-    | 3 | `test_createPRPwithNotAllowedAttributesInAddsFail` | CREATE a &lt;PRP&gt; for each of a list of request-only attributes (`op`, `to`, `fr`, `rqi`, `rvi`, `rsc`, `fc`, `ot`, `gid`, `tkns`, `ati`) used as an `adds` attribute name -> each expects BAD_REQUEST. |
-    | 4 | `test_createPRPwithNotAllowedAttributesInDelsFail` | Same list of request-only attributes but used in `dels` instead -> each expects BAD_REQUEST. |
-    | 5 | `test_createPRPwithNotAllowedResourceAttributeFail` | CREATE a &lt;PRP&gt; with `rtys=[AE]` and an `adds` entry naming an attribute (`mid`) that isn't valid for that resource type -> expects BAD_REQUEST. |
-    | 6 | `test_createPRPwithInvalidValueResourceAttributeFail` | CREATE a &lt;PRP&gt; with `rtys=[AE]` and an `adds` entry for `aei` with an invalid (non-string) value -> expects BAD_REQUEST. |
-    | 7 | `test_createPRPwithInvalidValueRequestParameterFail` | CREATE a &lt;PRP&gt; with an `adds` entry for `oet` with an invalid (boolean) value -> expects BAD_REQUEST. |
-    | 8 | `test_createPRPwithComplexResourceAttributeFail` | CREATE a &lt;PRP&gt; with `rtys=[ACP]` and an `adds` entry naming a complex/structured attribute (`pv`) -> expects BAD_REQUEST. |

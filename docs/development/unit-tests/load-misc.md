@@ -1,6 +1,6 @@
 # Load & Miscellaneous
 
-*4 test modules, 60 test cases. [&larr; Back to overview](index.md)*
+*3 test modules, 60 test cases. [&larr; Back to overview](index.md)*
 
 ??? note "`testLoad.py` — Load/stress testing of the CSE (12 tests)"
 
@@ -19,7 +19,7 @@
     | 11 | `test_storeSimpleCIN` | CREATE 1 &lt;AE&gt; and 1 &lt;CNT&gt; -> each expects CREATED; CREATE `count` &lt;CIN&gt;s with a small numeric string `con` ('23.5') -> each expects CREATED; DELETE the &lt;AE&gt;; measures elapsed time. |
     | 12 | `test_storeSimpleCINNoResponse` | Same as `test_storeSimpleCIN` but using the "no response" response type for each CREATE -> each expects NO_CONTENT; DELETE the &lt;AE&gt;; measures elapsed time. |
 
-??? note "`testMisc.py` — Miscellaneous CSE functionality not covered by a dedicated resource-type test file (44 tests)"
+??? note "`testMisc.py` — Miscellaneous CSE functionality not covered by a dedicated resource-type test file (46 tests)"
 
     | # | Test Method | Requests Performed |
     |---|---|---|
@@ -67,6 +67,8 @@
     | 42 | `test_noResponseDelete` | CREATE a &lt;CNT&gt; -> expects CREATED; DELETE it with `rt=noResponse` -> expects NO_CONTENT with an empty body. |
     | 43 | `test_resourceNameTypeMismatchFail` | CREATE a resource using `m2m:ae` as the JSON key but `T.CNT` as the declared type -> expects BAD_REQUEST. |
     | 44 | `test_fcntResourceNameTypeMismatchFail` | CREATE a resource using an arbitrary `m2m:foo` key with `T.FCNT` as the declared type -> expects BAD_REQUEST. |
+    | 45 | `test_createAEWithValidPOA` | CREATE an &lt;AE&gt; with a valid `poa` URL (`http://valid.url`) -> expects CREATED; DELETE it again -> expects DELETED. |
+    | 46 | `test_createAEWithInvalidPOAFail` | CREATE an &lt;AE&gt; with an invalid `poa` URL (`invalid-url`) -> expects BAD_REQUEST; CREATE an &lt;AE&gt; with a `poa` URL with an unsupported scheme (`invalid://url`) -> expects BAD_REQUEST. |
 
 ??? note "`testALST.py` — AE Contact List (ALST) resource type handling (2 tests)"
 
@@ -74,10 +76,3 @@
     |---|---|---|
     | 1 | `test_createALSTFail` | CREATE an &lt;ALST&gt; (AEContactList) directly under the &lt;CSEBase&gt; via a normal request -> expects OPERATION_NOT_ALLOWED (ALST can only be created internally, not via request). |
     | 2 | `test_deleteALSTFail` | DELETE the &lt;ALST&gt; under the &lt;CSEBase&gt; -> expects OPERATION_NOT_ALLOWED. |
-
-??? note "`testALPC.py` — AE Contact List Per CSE (ALPC) resource type handling, IN-CSE only (2 tests)"
-
-    | # | Test Method | Requests Performed |
-    |---|---|---|
-    | 1 | `test_createALPCFail` | (IN-CSE only) CREATE an &lt;ALPC&gt; directly under the &lt;CSEBase&gt; via a normal request -> expects OPERATION_NOT_ALLOWED (ALPC can only be created internally, not via request). |
-    | 2 | `test_deleteALPCFail` | (IN-CSE only) DELETE the &lt;ALPC&gt; under the &lt;CSEBase&gt; -> expects OPERATION_NOT_ALLOWED. |

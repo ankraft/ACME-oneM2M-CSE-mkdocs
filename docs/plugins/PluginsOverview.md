@@ -8,6 +8,8 @@ Another important aspect of plugins is that disabled plugins are not loaded at a
 
 Plugins are standard Python modules that are placed in a *plugins* directory within the CSE's base directory. The CSE automatically loads and integrates these plugins at startup. They are loaded in the Python module namespace `acmecse.plugins.<package>.<plugin_name>`. Plugins are loaded and processed in alphabetical case-insensitive order based on their filenames.
 
+Ready-to-use plugins that are contributed by the community are collected in the [ACME CSE Community Plugins repository](https://github.com/ankraft/ACME-oneM2M-CSE-plugins){target=_new}. They can also serve as examples for developing your own plugins. See [Community-Contributed Plugins](PluginCommunityContributed.md) for more information, including how to contribute your own plugins.
+
 
 ## Plugin Directories
 
