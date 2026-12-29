@@ -211,7 +211,7 @@ The plugin is loaded and initialized when the CSE starts. The [@init](https://ap
 !!! warning "Access to  CSE components during the initialization phase"
 	The [@init](https://api.acmecse.net/acmecse.helpers.PluginManager.html#init){target="_new"} method is called during the startup of the CSE. One must not rely on any other plugin or CSE components or data structures being available during this phase. Only the plugin's own initialization should be performed in this method.
 
-	To perform initialization that depends on other plugins or CSE components, use the [@start](#start---running) method, which for user-provided plugins is called after all plugins and the CSE are fully initialized. One can also [subscribe](../development/EventSystem.md#defining-an-event-handler-with-decorators) to the [cseStartup](../development/EventSystem.md#cse-related-events) event to perform initialization after the CSE is fully started.
+	To perform initialization that depends on other plugins or CSE components, use the [@start](#start-running) method, which for user-provided plugins is called after all plugins and the CSE are fully initialized. One can also [subscribe](../development/EventSystem.md#defining-an-event-handler-with-decorators) to the [cseStartup](../development/EventSystem.md#cse-related-events) event to perform initialization after the CSE is fully started.
 	
 The signature of the decorated method is as follows:
 
@@ -309,7 +309,7 @@ def stop(self) -> None:
 
 ### @restart - Restarting
 
-If the CSE is restarted internally, the plugin's [@restart](https://api.acmecse.net/acmecse.helpers.PluginManager.html#restart){target="_new"} decorated method is called. This allows the plugin to reinitialize any state or resources as needed. After this method is called, the plugin is considered to be in the running state again. However, neither the [@start](#start---running) nor [@stop](#stop---stopped) methods are called during a restart.
+If the CSE is restarted internally, the plugin's [@restart](https://api.acmecse.net/acmecse.helpers.PluginManager.html#restart){target="_new"} decorated method is called. This allows the plugin to reinitialize any state or resources as needed. After this method is called, the plugin is considered to be in the running state again. However, neither the [@start](#start-running) nor [@stop](#stop-stopped) methods are called during a restart.
 
 !!! note "Not restarting while Paused"
 	If the plugin is in *paused* state and the [@plugin](#plugin) class decorator has the `noRestartWhilePaused` flag set to `True`, the plugin will not be restarted while paused, and therefore the [@restart](https://api.acmecse.net/acmecse.helpers.PluginManager.html#restart){target="_new"} method will not be called. In this case, the plugin will remain in the paused state until it is unpaused, at which point the [@unpause](https://api.acmecse.net/acmecse.helpers.PluginManager.html#unpause){target="_new"} method will be called to resume its functions.

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1">
   <help_text/>
-  <zoom_level>12</zoom_level>
+  <zoom_level>1</zoom_level>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1020</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>869</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>HTTP Server
 REST
@@ -32,10 +32,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1032</x>
-      <y>372</y>
-      <w>36</w>
-      <h>156</h>
+      <x>870</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=()-
 </panel_attributes>
@@ -44,10 +44,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1032</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>870</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -58,10 +58,10 @@ requests</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1140</x>
-      <y>696</y>
-      <w>108</w>
-      <h>84</h>
+      <x>879</x>
+      <y>196</y>
+      <w>9</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle resource
@@ -73,10 +73,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1020</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>869</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Dispatcher
 symbol=component
@@ -87,10 +87,10 @@ transparency=0</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1020</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>869</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Resource Storage
 symbol=component
@@ -105,10 +105,10 @@ drawLine(21.8,11.4,20,15)</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1104</x>
-      <y>888</y>
-      <w>60</w>
-      <h>72</h>
+      <x>876</x>
+      <y>212</y>
+      <w>5</w>
+      <h>6</h>
     </coordinates>
     <panel_attributes>lt=()-
 BREAD
@@ -119,10 +119,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1092</x>
-      <y>840</y>
-      <w>60</w>
-      <h>72</h>
+      <x>875</x>
+      <y>208</y>
+      <w>5</w>
+      <h>6</h>
     </coordinates>
     <panel_attributes>lt=)-</panel_attributes>
     <additional_attributes>20.0;30.0;20.0;10.0</additional_attributes>
@@ -130,10 +130,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1260</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>889</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>oneM2M
 Resource Classes
@@ -145,10 +145,10 @@ transparency=0</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>849</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Importer
 symbol=component
@@ -159,10 +159,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>852</x>
-      <y>876</y>
-      <w>96</w>
-      <h>84</h>
+      <x>855</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 add
@@ -174,10 +174,10 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>540</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>829</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Configuration
 symbol=component
@@ -188,10 +188,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>624</x>
-      <y>888</y>
-      <w>72</w>
-      <h>72</h>
+      <x>836</x>
+      <y>212</y>
+      <w>6</w>
+      <h>6</h>
     </coordinates>
     <panel_attributes>lt=()-
 set/get
@@ -201,10 +201,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>1164</x>
-      <y>552</y>
-      <w>72</w>
-      <h>48</h>
+      <x>881</x>
+      <y>184</y>
+      <w>6</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>Flask
 waitress
@@ -220,10 +220,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>300</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>809</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Logging
 symbol=component
@@ -234,10 +234,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>384</x>
-      <y>876</y>
-      <w>96</w>
-      <h>84</h>
+      <x>816</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 info/debug
@@ -248,10 +248,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1032</x>
-      <y>1272</y>
-      <w>168</w>
-      <h>36</h>
+      <x>870</x>
+      <y>244</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Resources
 symbol=artifact
@@ -264,10 +264,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1032</x>
-      <y>1320</y>
-      <w>168</w>
-      <h>36</h>
+      <x>870</x>
+      <y>248</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Identifiers
 symbol=artifact
@@ -280,10 +280,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1008</x>
-      <y>1236</y>
-      <w>408</w>
-      <h>324</h>
+      <x>868</x>
+      <y>241</y>
+      <w>34</w>
+      <h>27</h>
     </coordinates>
     <panel_attributes>DB Tables
 transparency=0</panel_attributes>
@@ -292,10 +292,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1104</x>
-      <y>1020</y>
-      <w>36</w>
-      <h>84</h>
+      <x>876</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8</panel_attributes>
@@ -304,10 +304,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>1356</y>
-      <w>192</w>
-      <h>36</h>
+      <x>849</x>
+      <y>251</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Scripts
 symbol=artifact
@@ -320,10 +320,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>864</x>
-      <y>1020</y>
-      <w>36</w>
-      <h>84</h>
+      <x>856</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8</panel_attributes>
@@ -332,10 +332,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>312</x>
-      <y>1092</y>
-      <w>168</w>
-      <h>36</h>
+      <x>810</x>
+      <y>229</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Rotating Logs
 symbol=artifact
@@ -348,10 +348,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>396</x>
-      <y>1056</y>
-      <w>24</w>
-      <h>24</h>
+      <x>817</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -361,10 +361,10 @@ fontsize=12
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>384</x>
-      <y>1020</y>
-      <w>36</w>
-      <h>84</h>
+      <x>816</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8</panel_attributes>
@@ -373,10 +373,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1044</x>
-      <y>408</y>
-      <w>96</w>
-      <h>36</h>
+      <x>871</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -388,10 +388,10 @@ via http</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>540</x>
-      <y>1116</y>
-      <w>192</w>
-      <h>36</h>
+      <x>829</x>
+      <y>231</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Configuration File
 symbol=artifact
@@ -404,10 +404,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>624</x>
-      <y>1020</y>
-      <w>36</w>
-      <h>84</h>
+      <x>836</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8</panel_attributes>
@@ -416,10 +416,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1356</x>
-      <y>876</y>
-      <w>120</w>
-      <h>84</h>
+      <x>897</x>
+      <y>211</y>
+      <w>10</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 access resources
@@ -430,10 +430,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLPackage</id>
     <coordinates>
-      <x>24</x>
-      <y>444</y>
-      <w>3360</w>
-      <h>1152</h>
+      <x>786</x>
+      <y>175</y>
+      <w>280</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>ACME CSE
 --
@@ -445,10 +445,10 @@ transparency=0</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>312</x>
-      <y>1140</y>
-      <w>168</w>
-      <h>36</h>
+      <x>810</x>
+      <y>233</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Console
 symbol=artifact
@@ -461,10 +461,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>300</x>
-      <y>1080</y>
-      <w>192</w>
-      <h>108</h>
+      <x>809</x>
+      <y>228</y>
+      <w>16</w>
+      <h>9</h>
     </coordinates>
     <panel_attributes>transparency=0</panel_attributes>
     <additional_attributes/>
@@ -472,10 +472,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>300</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>809</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Security Manager
 symbol=component
@@ -486,10 +486,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>336</x>
-      <y>684</y>
-      <w>96</w>
-      <h>96</h>
+      <x>812</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 check
@@ -500,10 +500,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1344</x>
-      <y>696</y>
-      <w>84</w>
-      <h>84</h>
+      <x>896</x>
+      <y>196</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle
@@ -517,10 +517,10 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>636</x>
-      <y>1056</y>
-      <w>24</w>
-      <h>24</h>
+      <x>837</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -530,10 +530,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>876</x>
-      <y>1056</y>
-      <w>24</w>
-      <h>24</h>
+      <x>857</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -543,10 +543,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1116</x>
-      <y>1056</y>
-      <w>24</w>
-      <h>24</h>
+      <x>877</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -556,10 +556,10 @@ fontsize=12
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1200</x>
-      <y>948</y>
-      <w>84</w>
-      <h>48</h>
+      <x>884</x>
+      <y>217</y>
+      <w>7</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>lt=-
 stores
@@ -570,10 +570,10 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1236</x>
-      <y>972</y>
-      <w>24</w>
-      <h>24</h>
+      <x>887</x>
+      <y>219</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -583,10 +583,10 @@ fontsize=12
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>1224</x>
-      <y>1512</y>
-      <w>168</w>
-      <h>36</h>
+      <x>886</x>
+      <y>264</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>In PostgreSQL, memory
 or file system
@@ -601,10 +601,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>432</x>
-      <y>696</y>
-      <w>96</w>
-      <h>84</h>
+      <x>820</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -615,10 +615,10 @@ resources</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>849</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Notification Manager
 symbol=component
@@ -633,10 +633,10 @@ drawLine(21.8,11.4,20,15)</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1116</x>
-      <y>372</y>
-      <w>60</w>
-      <h>156</h>
+      <x>877</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=)-</panel_attributes>
     <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
@@ -644,10 +644,10 @@ drawLine(21.8,11.4,20,15)</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1140</x>
-      <y>408</y>
-      <w>72</w>
-      <h>36</h>
+      <x>879</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -659,10 +659,10 @@ via http</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>876</x>
-      <y>684</y>
-      <w>72</w>
-      <h>96</h>
+      <x>857</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 add/del
@@ -673,10 +673,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>936</x>
-      <y>696</y>
-      <w>96</w>
-      <h>84</h>
+      <x>862</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -687,10 +687,10 @@ resources</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1500</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>909</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>RemoteCSE Manager
 symbol=component
@@ -713,10 +713,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1032</x>
-      <y>1368</y>
-      <w>168</w>
-      <h>36</h>
+      <x>870</x>
+      <y>252</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Subscriptions
 symbol=artifact
@@ -729,10 +729,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1308</x>
-      <y>876</y>
-      <w>72</w>
-      <h>84</h>
+      <x>893</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 fontsize=8
@@ -744,10 +744,10 @@ set/get
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1272</x>
-      <y>876</y>
-      <w>60</w>
-      <h>36</h>
+      <x>890</x>
+      <y>211</y>
+      <w>5</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lt=..&gt;
 fontsize=8</panel_attributes>
@@ -756,10 +756,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1164</x>
-      <y>588</y>
-      <w>72</w>
-      <h>84</h>
+      <x>881</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 send
@@ -770,10 +770,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>792</x>
-      <y>696</y>
-      <w>108</w>
-      <h>84</h>
+      <x>850</x>
+      <y>196</y>
+      <w>9</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -783,10 +783,10 @@ send NOTIFY</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1296</x>
-      <y>228</y>
-      <w>192</w>
-      <h>96</h>
+      <x>892</x>
+      <y>157</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>WebUI
 symbol=component
@@ -805,10 +805,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1188</x>
-      <y>252</y>
-      <w>132</w>
-      <h>60</h>
+      <x>883</x>
+      <y>159</y>
+      <w>11</w>
+      <h>5</h>
     </coordinates>
     <panel_attributes>lt=)-</panel_attributes>
     <additional_attributes>20.0;20.0;90.0;20.0</additional_attributes>
@@ -816,10 +816,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1200</x>
-      <y>312</y>
-      <w>240</w>
-      <h>264</h>
+      <x>884</x>
+      <y>164</y>
+      <w>20</w>
+      <h>22</h>
     </coordinates>
     <panel_attributes>lt=-
 serves
@@ -830,10 +830,10 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1200</x>
-      <y>228</y>
-      <w>60</w>
-      <h>36</h>
+      <x>884</x>
+      <y>157</y>
+      <w>5</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -845,10 +845,10 @@ via http</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1980</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>949</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Announcement
 Manager
@@ -872,10 +872,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1740</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>929</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Group
 Manager
@@ -895,10 +895,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1860</x>
-      <y>684</y>
-      <w>84</w>
-      <h>96</h>
+      <x>939</x>
+      <y>195</y>
+      <w>7</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>handle
 group
@@ -910,10 +910,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1764</x>
-      <y>696</y>
-      <w>96</w>
-      <h>84</h>
+      <x>931</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 access
@@ -924,10 +924,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1740</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>929</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Statistics
 symbol=component
@@ -946,10 +946,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1032</x>
-      <y>1416</y>
-      <w>168</w>
-      <h>36</h>
+      <x>870</x>
+      <y>256</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>CSE Statistics
 symbol=artifact
@@ -962,10 +962,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1812</x>
-      <y>864</y>
-      <w>72</w>
-      <h>96</h>
+      <x>935</x>
+      <y>210</y>
+      <w>6</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=)-
 store
@@ -976,10 +976,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1752</x>
-      <y>876</y>
-      <w>60</w>
-      <h>84</h>
+      <x>930</x>
+      <y>211</y>
+      <w>5</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 recv
@@ -990,10 +990,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1500</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>909</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Event Manager
 symbol=component
@@ -1008,10 +1008,10 @@ drawLine(21.8,11.4,20,15)</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1596</x>
-      <y>876</y>
-      <w>60</w>
-      <h>84</h>
+      <x>917</x>
+      <y>211</y>
+      <w>5</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 recv
@@ -1022,10 +1022,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1512</x>
-      <y>876</y>
-      <w>96</w>
-      <h>84</h>
+      <x>910</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 manage
@@ -1037,10 +1037,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1632</x>
-      <y>876</y>
-      <w>72</w>
-      <h>84</h>
+      <x>920</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fwd
@@ -1051,10 +1051,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1872</x>
-      <y>876</y>
-      <w>72</w>
-      <h>84</h>
+      <x>940</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 statistics
@@ -1064,10 +1064,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>540</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>829</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Registration Manager
 symbol=component
@@ -1082,10 +1082,10 @@ drawLine(21.8,11.4,20,15)</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>576</x>
-      <y>696</y>
-      <w>72</w>
-      <h>84</h>
+      <x>832</x>
+      <y>196</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 register
@@ -1095,10 +1095,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>648</x>
-      <y>696</y>
-      <w>96</w>
-      <h>84</h>
+      <x>838</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -1109,10 +1109,10 @@ resources</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2220</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>969</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Validation
 Manager
@@ -1124,10 +1124,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2304</x>
-      <y>876</y>
-      <w>84</w>
-      <h>84</h>
+      <x>976</x>
+      <y>211</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle
@@ -1138,10 +1138,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1260</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>889</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Request
 Manager
@@ -1153,10 +1153,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1260</x>
-      <y>684</y>
-      <w>108</w>
-      <h>96</h>
+      <x>889</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle 
@@ -1169,10 +1169,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1992</x>
-      <y>684</y>
-      <w>108</w>
-      <h>96</h>
+      <x>950</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>handle
 resource
@@ -1184,10 +1184,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1536</x>
-      <y>684</y>
-      <w>108</w>
-      <h>96</h>
+      <x>912</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle
@@ -1199,10 +1199,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2076</x>
-      <y>672</y>
-      <w>120</w>
-      <h>108</h>
+      <x>957</x>
+      <y>194</y>
+      <w>10</w>
+      <h>9</h>
     </coordinates>
     <panel_attributes>remote
 resource
@@ -1214,10 +1214,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1020</x>
-      <y>696</y>
-      <w>96</w>
-      <h>84</h>
+      <x>869</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 security &amp;
@@ -1229,10 +1229,10 @@ fontsize=8
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>552</x>
-      <y>828</y>
-      <w>168</w>
-      <h>24</h>
+      <x>830</x>
+      <y>207</y>
+      <w>14</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>incl. resource expirations
 transparency=100
@@ -1246,10 +1246,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLPackage</id>
     <coordinates>
-      <x>1260</x>
-      <y>36</y>
-      <w>264</w>
-      <h>324</h>
+      <x>889</x>
+      <y>141</y>
+      <w>22</w>
+      <h>27</h>
     </coordinates>
     <panel_attributes>Web UI
 transparency=0
@@ -1259,10 +1259,10 @@ layer=-2</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1296</x>
-      <y>96</y>
-      <w>192</w>
-      <h>96</h>
+      <x>892</x>
+      <y>146</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>HTTP Server
 REST
@@ -1286,10 +1286,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1332</x>
-      <y>180</y>
-      <w>60</w>
-      <h>72</h>
+      <x>895</x>
+      <y>153</y>
+      <w>5</w>
+      <h>6</h>
     </coordinates>
     <panel_attributes>lt=-
 serves
@@ -1299,10 +1299,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1188</x>
-      <y>120</y>
-      <w>132</w>
-      <h>60</h>
+      <x>883</x>
+      <y>148</y>
+      <w>11</w>
+      <h>5</h>
     </coordinates>
     <panel_attributes>lt=)-</panel_attributes>
     <additional_attributes>20.0;20.0;90.0;20.0</additional_attributes>
@@ -1310,10 +1310,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1200</x>
-      <y>96</y>
-      <w>60</w>
-      <h>36</h>
+      <x>884</x>
+      <y>146</y>
+      <w>5</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -1325,10 +1325,10 @@ Mca</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1416</x>
-      <y>180</y>
-      <w>96</w>
-      <h>72</h>
+      <x>902</x>
+      <y>153</y>
+      <w>8</w>
+      <h>6</h>
     </coordinates>
     <panel_attributes>lt=-
 Mca via proxy
@@ -1338,10 +1338,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1032</x>
-      <y>1464</y>
-      <w>168</w>
-      <h>36</h>
+      <x>870</x>
+      <y>260</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Batch Notifications
 symbol=artifact
@@ -1354,10 +1354,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1404</x>
-      <y>684</y>
-      <w>84</w>
-      <h>96</h>
+      <x>901</x>
+      <y>195</y>
+      <w>7</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=)-
 send
@@ -1369,10 +1369,10 @@ fontsize=8
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1620</x>
-      <y>696</y>
-      <w>96</w>
-      <h>84</h>
+      <x>919</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -1383,10 +1383,10 @@ resources</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>0</x>
-      <y>0</y>
-      <w>3408</w>
-      <h>1644</h>
+      <x>784</x>
+      <y>138</y>
+      <w>284</w>
+      <h>137</h>
     </coordinates>
     <panel_attributes>lw=0
 bg=white
@@ -1397,10 +1397,10 @@ layer=-3</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>444</x>
-      <y>1008</y>
-      <w>72</w>
-      <h>36</h>
+      <x>821</x>
+      <y>222</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>rich
 transparency=0
@@ -1414,10 +1414,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2220</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>969</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>TimeSeries
 Manager
@@ -1437,10 +1437,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2232</x>
-      <y>684</y>
-      <w>84</w>
-      <h>96</h>
+      <x>970</x>
+      <y>195</y>
+      <w>7</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle new
@@ -1452,10 +1452,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1500</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>909</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Console
 (rich, minimal)
@@ -1475,10 +1475,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1584</x>
-      <y>384</y>
-      <w>84</w>
-      <h>144</h>
+      <x>916</x>
+      <y>170</y>
+      <w>7</w>
+      <h>12</h>
     </coordinates>
     <panel_attributes>lt=()-
 m1=handle\nuser input
@@ -1488,10 +1488,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1608</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>918</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 various
@@ -1501,10 +1501,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2316</x>
-      <y>684</y>
-      <w>108</w>
-      <h>96</h>
+      <x>977</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=)-
 send
@@ -1516,10 +1516,10 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>849</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>MQTT Client
 REST
@@ -1543,10 +1543,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>792</x>
-      <y>372</y>
-      <w>36</w>
-      <h>156</h>
+      <x>850</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=()-
 </panel_attributes>
@@ -1555,10 +1555,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>792</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>850</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -1569,10 +1569,10 @@ requests</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>936</x>
-      <y>552</y>
-      <w>60</w>
-      <h>36</h>
+      <x>862</x>
+      <y>184</y>
+      <w>5</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Paho
 transparency=0
@@ -1586,10 +1586,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>804</x>
-      <y>408</y>
-      <w>96</w>
-      <h>36</h>
+      <x>851</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -1601,10 +1601,10 @@ via MQTT</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>888</x>
-      <y>372</y>
-      <w>60</w>
-      <h>156</h>
+      <x>858</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=)-</panel_attributes>
     <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
@@ -1612,10 +1612,10 @@ via MQTT</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>912</x>
-      <y>408</y>
-      <w>72</w>
-      <h>36</h>
+      <x>860</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -1627,10 +1627,10 @@ via MQTT</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>924</x>
-      <y>588</y>
-      <w>72</w>
-      <h>84</h>
+      <x>861</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 send
@@ -1641,10 +1641,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1980</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>949</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Script Manager
 symbol=component
@@ -1655,10 +1655,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2052</x>
-      <y>864</y>
-      <w>60</w>
-      <h>96</h>
+      <x>955</x>
+      <y>210</y>
+      <w>5</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 recv
@@ -1669,10 +1669,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1968</x>
-      <y>864</y>
-      <w>96</w>
-      <h>96</h>
+      <x>948</x>
+      <y>210</y>
+      <w>8</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=)-
 call service 
@@ -1684,10 +1684,10 @@ fontsize=8
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2100</x>
-      <y>864</y>
-      <w>60</w>
-      <h>96</h>
+      <x>959</x>
+      <y>210</y>
+      <w>5</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 run
@@ -1698,10 +1698,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1152</x>
-      <y>372</y>
-      <w>84</w>
-      <h>156</h>
+      <x>880</x>
+      <y>169</y>
+      <w>7</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=()-
 </panel_attributes>
@@ -1710,10 +1710,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1212</x>
-      <y>408</y>
-      <w>48</w>
-      <h>36</h>
+      <x>885</x>
+      <y>172</y>
+      <w>4</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -1725,10 +1725,10 @@ Tester</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2460</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>989</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Time
 Manager
@@ -1748,10 +1748,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2544</x>
-      <y>684</y>
-      <w>72</w>
-      <h>96</h>
+      <x>996</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 time
@@ -1763,10 +1763,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1980</x>
-      <y>1092</y>
-      <w>192</w>
-      <h>36</h>
+      <x>949</x>
+      <y>229</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Scripts
 symbol=artifact
@@ -1783,10 +1783,10 @@ drawLine(21.8,11.4,20,15) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2064</x>
-      <y>1020</y>
-      <w>36</w>
-      <h>96</h>
+      <x>956</x>
+      <y>223</y>
+      <w>3</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8
@@ -1796,10 +1796,10 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2076</x>
-      <y>1068</y>
-      <w>24</w>
-      <h>24</h>
+      <x>957</x>
+      <y>227</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -1809,10 +1809,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1980</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>949</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Upper Tester
 symbol=component
@@ -1831,10 +1831,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2064</x>
-      <y>384</y>
-      <w>96</w>
-      <h>144</h>
+      <x>956</x>
+      <y>170</y>
+      <w>8</w>
+      <h>12</h>
     </coordinates>
     <panel_attributes>lt=()-
 m1=Upper Tester\nrequests
@@ -1844,10 +1844,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2004</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>951</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 requests
@@ -1857,10 +1857,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2100</x>
-      <y>588</y>
-      <w>72</w>
-      <h>84</h>
+      <x>959</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 scripts
@@ -1870,10 +1870,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2784</x>
-      <y>684</y>
-      <w>72</w>
-      <h>96</h>
+      <x>1016</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle
@@ -1885,10 +1885,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2700</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>1009</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Semantic
 Manager
@@ -1908,10 +1908,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1740</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>929</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Text UI
 symbol=component
@@ -1930,10 +1930,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1872</x>
-      <y>588</y>
-      <w>72</w>
-      <h>84</h>
+      <x>940</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 logging
@@ -1944,10 +1944,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1764</x>
-      <y>588</y>
-      <w>96</w>
-      <h>84</h>
+      <x>931</x>
+      <y>187</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 requests
@@ -1959,10 +1959,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1824</x>
-      <y>384</y>
-      <w>84</w>
-      <h>144</h>
+      <x>936</x>
+      <y>170</y>
+      <w>7</w>
+      <h>12</h>
     </coordinates>
     <panel_attributes>lt=()-
 m1=nuser input
@@ -1972,10 +1972,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1224</x>
-      <y>1272</y>
-      <w>168</w>
-      <h>36</h>
+      <x>886</x>
+      <y>244</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Actions
 symbol=artifact
@@ -1988,10 +1988,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1224</x>
-      <y>1368</y>
-      <w>168</w>
-      <h>36</h>
+      <x>886</x>
+      <y>252</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Schedules
 symbol=artifact
@@ -2004,10 +2004,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1224</x>
-      <y>1320</y>
-      <w>168</w>
-      <h>36</h>
+      <x>886</x>
+      <y>248</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Requests
 symbol=artifact
@@ -2020,10 +2020,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>768</x>
-      <y>1080</y>
-      <w>216</w>
-      <h>324</h>
+      <x>848</x>
+      <y>228</y>
+      <w>18</w>
+      <h>27</h>
     </coordinates>
     <panel_attributes>Imports
 transparency=0</panel_attributes>
@@ -2032,10 +2032,10 @@ transparency=0</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>1116</y>
-      <w>192</w>
-      <h>36</h>
+      <x>849</x>
+      <y>231</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Attribute Policies
 symbol=artifact
@@ -2048,10 +2048,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>1164</y>
-      <w>192</w>
-      <h>36</h>
+      <x>849</x>
+      <y>235</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>FlexContainer Policies
 symbol=artifact
@@ -2064,10 +2064,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2460</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>989</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Onboarding
 symbol=component
@@ -2078,10 +2078,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2544</x>
-      <y>876</y>
-      <w>84</w>
-      <h>84</h>
+      <x>996</x>
+      <y>211</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle
@@ -2092,10 +2092,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2700</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>1009</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Location
 Manager
@@ -2115,10 +2115,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2784</x>
-      <y>876</y>
-      <w>72</w>
-      <h>84</h>
+      <x>1016</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle
@@ -2130,10 +2130,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2928</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>1028</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Action
 Manager
@@ -2153,10 +2153,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>3048</x>
-      <y>684</y>
-      <w>72</w>
-      <h>96</h>
+      <x>1038</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 handle
@@ -2168,10 +2168,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2940</x>
-      <y>684</y>
-      <w>96</w>
-      <h>96</h>
+      <x>1029</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=)-
 call service 
@@ -2183,10 +2183,10 @@ fontsize=8
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>2664</x>
-      <y>780</y>
-      <w>72</w>
-      <h>36</h>
+      <x>1006</x>
+      <y>203</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>rdflib
 transparency=0
@@ -2200,10 +2200,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>540</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>829</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>WebSocket
 Server/Client
@@ -2228,10 +2228,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>708</x>
-      <y>552</y>
-      <w>48</w>
-      <h>36</h>
+      <x>843</x>
+      <y>184</y>
+      <w>4</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>WS
 transparency=0
@@ -2245,10 +2245,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>552</x>
-      <y>372</y>
-      <w>36</w>
-      <h>156</h>
+      <x>830</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=()-
 </panel_attributes>
@@ -2257,10 +2257,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>564</x>
-      <y>408</y>
-      <w>96</w>
-      <h>36</h>
+      <x>831</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -2272,10 +2272,10 @@ via WS</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>648</x>
-      <y>372</y>
-      <w>60</w>
-      <h>156</h>
+      <x>838</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=)-</panel_attributes>
     <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
@@ -2283,10 +2283,10 @@ via WS</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>672</x>
-      <y>408</y>
-      <w>72</w>
-      <h>36</h>
+      <x>840</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -2298,10 +2298,10 @@ via WS</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>684</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>841</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
   send
@@ -2312,10 +2312,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>552</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>830</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -2326,10 +2326,10 @@ requests</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1008</x>
-      <y>1080</y>
-      <w>192</w>
-      <h>96</h>
+      <x>868</x>
+      <y>228</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>TinyDB
 DB Binding
@@ -2350,10 +2350,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1224</x>
-      <y>1080</y>
-      <w>192</w>
-      <h>96</h>
+      <x>886</x>
+      <y>228</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>PostgreSQL
 DB Binding
@@ -2373,10 +2373,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1104</x>
-      <y>1020</y>
-      <w>228</w>
-      <h>84</h>
+      <x>876</x>
+      <y>223</y>
+      <w>19</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8</panel_attributes>
@@ -2385,10 +2385,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1140</x>
-      <y>1080</y>
-      <w>24</w>
-      <h>24</h>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -2398,10 +2398,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1140</x>
-      <y>1080</y>
-      <w>24</w>
-      <h>24</h>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -2411,10 +2411,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1140</x>
-      <y>1080</y>
-      <w>24</w>
-      <h>24</h>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -2424,10 +2424,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1140</x>
-      <y>1080</y>
-      <w>24</w>
-      <h>24</h>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -2437,10 +2437,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1140</x>
-      <y>1080</y>
-      <w>24</w>
-      <h>24</h>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -2450,10 +2450,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1308</x>
-      <y>1056</y>
-      <w>24</w>
-      <h>24</h>
+      <x>893</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -2463,10 +2463,10 @@ fontsize=12
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1104</x>
-      <y>1164</y>
-      <w>132</w>
-      <h>96</h>
+      <x>876</x>
+      <y>235</y>
+      <w>11</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=..
 fontsize=8</panel_attributes>
@@ -2475,10 +2475,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1200</x>
-      <y>1164</y>
-      <w>132</w>
-      <h>96</h>
+      <x>884</x>
+      <y>235</y>
+      <w>11</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=..
 fontsize=8</panel_attributes>
@@ -2487,10 +2487,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>300</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>809</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>CoAP
 Server/Client
@@ -2515,10 +2515,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>432</x>
-      <y>576</y>
-      <w>96</w>
-      <h>36</h>
+      <x>820</x>
+      <y>186</y>
+      <w>8</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>CoAPthon3-
 ACME-CSE
@@ -2533,10 +2533,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>324</x>
-      <y>372</y>
-      <w>36</w>
-      <h>156</h>
+      <x>811</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=()-
 </panel_attributes>
@@ -2545,10 +2545,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>336</x>
-      <y>408</y>
-      <w>96</w>
-      <h>36</h>
+      <x>812</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -2560,10 +2560,10 @@ via CoAP</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>408</x>
-      <y>372</y>
-      <w>60</w>
-      <h>156</h>
+      <x>818</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=)-</panel_attributes>
     <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
@@ -2571,10 +2571,10 @@ via CoAP</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>444</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>821</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
   send
@@ -2585,10 +2585,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>312</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>810</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 fontsize=8
@@ -2599,10 +2599,10 @@ requests</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>432</x>
-      <y>408</y>
-      <w>72</w>
-      <h>36</h>
+      <x>820</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -2614,10 +2614,10 @@ via CoAP</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2220</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>969</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Management API
 symbol=component
@@ -2636,10 +2636,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2304</x>
-      <y>384</y>
-      <w>96</w>
-      <h>144</h>
+      <x>976</x>
+      <y>170</y>
+      <w>8</w>
+      <h>12</h>
     </coordinates>
     <panel_attributes>lt=()-
 m1=nmanagement\nrequests
@@ -2649,10 +2649,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2292</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>975</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 various
@@ -2662,10 +2662,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1176</x>
-      <y>372</y>
-      <w>108</w>
-      <h>156</h>
+      <x>882</x>
+      <y>169</y>
+      <w>9</w>
+      <h>13</h>
     </coordinates>
     <panel_attributes>lt=()-
 </panel_attributes>
@@ -2674,10 +2674,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1260</x>
-      <y>408</y>
-      <w>72</w>
-      <h>36</h>
+      <x>889</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=8
@@ -2689,10 +2689,10 @@ API</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2928</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>1028</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Plugin
 Manager
@@ -2704,10 +2704,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2892</x>
-      <y>1020</y>
-      <w>156</w>
-      <h>132</h>
+      <x>1025</x>
+      <y>223</y>
+      <w>13</w>
+      <h>11</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8
@@ -2717,10 +2717,10 @@ fontsize=8
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>3012</x>
-      <y>876</y>
-      <w>72</w>
-      <h>84</h>
+      <x>1035</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 Lifecycle
@@ -2731,10 +2731,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>540</x>
-      <y>1164</y>
-      <w>192</w>
-      <h>36</h>
+      <x>829</x>
+      <y>235</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Apache Zookeeper
 symbol=artifact
@@ -2747,10 +2747,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>528</x>
-      <y>1080</y>
-      <w>216</w>
-      <h>180</h>
+      <x>828</x>
+      <y>228</y>
+      <w>18</w>
+      <h>15</h>
     </coordinates>
     <panel_attributes>Configurations
 transparency=0</panel_attributes>
@@ -2759,10 +2759,10 @@ transparency=0</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>540</x>
-      <y>1212</y>
-      <w>192</w>
-      <h>36</h>
+      <x>829</x>
+      <y>239</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Environment
 symbol=artifact
@@ -2775,10 +2775,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2448</x>
-      <y>504</y>
-      <w>192</w>
-      <h>96</h>
+      <x>988</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Structure API
 symbol=component
@@ -2797,10 +2797,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2472</x>
-      <y>588</y>
-      <w>84</w>
-      <h>84</h>
+      <x>990</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 requests
@@ -2810,10 +2810,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2568</x>
-      <y>588</y>
-      <w>72</w>
-      <h>84</h>
+      <x>998</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=)-
 scripts
@@ -2823,10 +2823,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>2532</x>
-      <y>384</y>
-      <w>72</w>
-      <h>144</h>
+      <x>995</x>
+      <y>170</y>
+      <w>6</w>
+      <h>12</h>
     </coordinates>
     <panel_attributes>lt=()-
 m1=structure\nrequests
@@ -2836,10 +2836,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1032</x>
-      <y>1512</y>
-      <w>168</w>
-      <h>36</h>
+      <x>870</x>
+      <y>264</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Child Resources
 symbol=artifact
@@ -2852,10 +2852,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1224</x>
-      <y>1416</y>
-      <w>168</w>
-      <h>36</h>
+      <x>886</x>
+      <y>256</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Originators
 symbol=artifact
@@ -2868,10 +2868,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1224</x>
-      <y>1464</y>
-      <w>168</w>
-      <h>36</h>
+      <x>886</x>
+      <y>260</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Structured IDs
 symbol=artifact
@@ -2884,10 +2884,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>1212</y>
-      <w>192</w>
-      <h>36</h>
+      <x>849</x>
+      <y>239</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Resource Type Policies
 symbol=artifact
@@ -2900,10 +2900,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>1260</y>
-      <w>192</w>
-      <h>36</h>
+      <x>849</x>
+      <y>243</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Enumerations
 symbol=artifact
@@ -2916,10 +2916,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>780</x>
-      <y>1308</y>
-      <w>192</w>
-      <h>36</h>
+      <x>849</x>
+      <y>247</y>
+      <w>16</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>Configuration Docs
 symbol=artifact
@@ -2932,10 +2932,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>60</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>789</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>DAS Manager
 symbol=component
@@ -2954,10 +2954,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>84</x>
-      <y>672</y>
-      <w>108</w>
-      <h>108</h>
+      <x>791</x>
+      <y>194</y>
+      <w>9</w>
+      <h>9</h>
     </coordinates>
     <panel_attributes>check
 permissions
@@ -2968,10 +2968,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>60</x>
-      <y>204</y>
-      <w>192</w>
-      <h>96</h>
+      <x>789</x>
+      <y>155</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Dynamic
 Authorization
@@ -2984,10 +2984,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>96</x>
-      <y>288</y>
-      <w>120</w>
-      <h>108</h>
+      <x>792</x>
+      <y>162</y>
+      <w>10</w>
+      <h>9</h>
     </coordinates>
     <panel_attributes>Mca Notifications
 
@@ -2998,10 +2998,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLPackage</id>
     <coordinates>
-      <x>24</x>
-      <y>144</y>
-      <w>264</w>
-      <h>204</h>
+      <x>786</x>
+      <y>150</y>
+      <w>22</w>
+      <h>17</h>
     </coordinates>
     <panel_attributes>DAS
 transparency=0
@@ -3011,10 +3011,10 @@ layer=-2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>96</x>
-      <y>348</y>
-      <w>72</w>
-      <h>372</h>
+      <x>792</x>
+      <y>167</y>
+      <w>6</w>
+      <h>31</h>
     </coordinates>
     <panel_attributes>consults
 lt=-
@@ -3024,10 +3024,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>192</x>
-      <y>684</y>
-      <w>96</w>
-      <h>96</h>
+      <x>800</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=()-
 check
@@ -3038,10 +3038,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>60</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>789</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Credential Manager
 symbol=component
@@ -3060,10 +3060,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>144</x>
-      <y>876</y>
-      <w>96</w>
-      <h>84</h>
+      <x>796</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=()-
 check
@@ -3074,10 +3074,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>60</x>
-      <y>1080</y>
-      <w>192</w>
-      <h>228</h>
+      <x>789</x>
+      <y>228</y>
+      <w>16</w>
+      <h>19</h>
     </coordinates>
     <panel_attributes>Credentials
 transparency=0</panel_attributes>
@@ -3086,10 +3086,10 @@ transparency=0</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>72</x>
-      <y>1116</y>
-      <w>168</w>
-      <h>36</h>
+      <x>790</x>
+      <y>231</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>certs/http_basic_auth.txt
 symbol=artifact
@@ -3102,10 +3102,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>72</x>
-      <y>1164</y>
-      <w>168</w>
-      <h>36</h>
+      <x>790</x>
+      <y>235</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>certs/http_token_auth.txt
 symbol=artifact
@@ -3118,10 +3118,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>72</x>
-      <y>1212</y>
-      <w>168</w>
-      <h>36</h>
+      <x>790</x>
+      <y>239</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>certs/ws_basic_auth.txt
 symbol=artifact
@@ -3134,10 +3134,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>72</x>
-      <y>1260</y>
-      <w>168</w>
-      <h>36</h>
+      <x>790</x>
+      <y>243</y>
+      <w>14</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>certs/ws_token_auth.txt
 symbol=artifact
@@ -3150,10 +3150,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>144</x>
-      <y>1020</y>
-      <w>36</w>
-      <h>84</h>
+      <x>796</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8</panel_attributes>
@@ -3162,10 +3162,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>156</x>
-      <y>1056</y>
-      <w>24</w>
-      <h>24</h>
+      <x>797</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -3175,10 +3175,10 @@ fontsize=12
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3156</x>
-      <y>756</y>
-      <w>192</w>
-      <h>96</h>
+      <x>1047</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>TriggerRequest
 Manager
@@ -3202,10 +3202,10 @@ drawLine(14,68,14,71) lw=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>3180</x>
-      <y>684</y>
-      <w>96</w>
-      <h>96</h>
+      <x>1049</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=)-
 call service 
@@ -3217,10 +3217,10 @@ fontsize=8
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>3264</x>
-      <y>684</y>
-      <w>108</w>
-      <h>96</h>
+      <x>1056</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes> handle trigger
  requests
@@ -3231,10 +3231,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3156</x>
-      <y>936</y>
-      <w>192</w>
-      <h>96</h>
+      <x>1047</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>Interceptor
 Manager
@@ -3246,10 +3246,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>3264</x>
-      <y>864</y>
-      <w>84</w>
-      <h>96</h>
+      <x>1056</x>
+      <y>210</y>
+      <w>7</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes> intercept
  requests
@@ -3260,10 +3260,10 @@ fontsize=8</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>3180</x>
-      <y>864</y>
-      <w>96</w>
-      <h>96</h>
+      <x>1049</x>
+      <y>210</y>
+      <w>8</w>
+      <h>8</h>
     </coordinates>
     <panel_attributes>lt=)-
  call plugin
@@ -3275,24 +3275,24 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2796</x>
-      <y>1128</y>
-      <w>216</w>
-      <h>204</h>
+      <x>1017</x>
+      <y>232</y>
+      <w>18</w>
+      <h>17</h>
     </coordinates>
-    <panel_attributes>Runtime Plugins
+    <panel_attributes>Core Plugins
 transparency=0</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2808</x>
-      <y>1164</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1018</x>
+      <y>235</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
-    <panel_attributes>Runtime Plugin
+    <panel_attributes>Core Plugin
 symbol=component
 halign=center
 layer=1
@@ -3311,10 +3311,10 @@ drawLine(14,28,14,31) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2820</x>
-      <y>1176</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1019</x>
+      <y>236</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>transparency=0
 layer=1</panel_attributes>
@@ -3323,12 +3323,12 @@ layer=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2808</x>
-      <y>1248</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1018</x>
+      <y>242</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
-    <panel_attributes>Runtime
+    <panel_attributes>Core
 Interceptor Plugin
 symbol=component
 halign=center
@@ -3348,10 +3348,10 @@ drawLine(14,28,14,31) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2820</x>
-      <y>1260</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1019</x>
+      <y>243</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>transparency=0
 layer=1</panel_attributes>
@@ -3360,10 +3360,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3036</x>
-      <y>1128</y>
-      <w>216</w>
-      <h>204</h>
+      <x>1037</x>
+      <y>232</y>
+      <w>18</w>
+      <h>17</h>
     </coordinates>
     <panel_attributes>User Provided Plugins
 transparency=0</panel_attributes>
@@ -3372,10 +3372,10 @@ transparency=0</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>3012</x>
-      <y>1020</y>
-      <w>156</w>
-      <h>132</h>
+      <x>1035</x>
+      <y>223</y>
+      <w>13</w>
+      <h>11</h>
     </coordinates>
     <panel_attributes>lt=-
 fontsize=8
@@ -3385,10 +3385,10 @@ fontsize=8
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3048</x>
-      <y>1164</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1038</x>
+      <y>235</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>User Plugin
 symbol=component
@@ -3409,10 +3409,10 @@ drawLine(14,28,14,31) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3060</x>
-      <y>1176</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1039</x>
+      <y>236</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>transparency=0
 layer=1</panel_attributes>
@@ -3421,10 +3421,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3048</x>
-      <y>1248</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1038</x>
+      <y>242</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>User
 Interceptor Plugin
@@ -3446,10 +3446,10 @@ drawLine(14,28,14,31) lw=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3060</x>
-      <y>1260</y>
-      <w>180</w>
-      <h>48</h>
+      <x>1039</x>
+      <y>243</y>
+      <w>15</w>
+      <h>4</h>
     </coordinates>
     <panel_attributes>transparency=0
 layer=1</panel_attributes>
@@ -3458,10 +3458,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLNote</id>
     <coordinates>
-      <x>2664</x>
-      <y>960</y>
-      <w>72</w>
-      <h>36</h>
+      <x>1006</x>
+      <y>218</y>
+      <w>6</w>
+      <h>3</h>
     </coordinates>
     <panel_attributes>shapely
 transparency=0
@@ -3475,10 +3475,10 @@ fontsize=10</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>2892</x>
-      <y>1104</y>
-      <w>24</w>
-      <h>24</h>
+      <x>1025</x>
+      <y>230</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
@@ -3489,10 +3489,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>3132</x>
-      <y>1104</y>
-      <w>24</w>
-      <h>24</h>
+      <x>1045</x>
+      <y>230</y>
+      <w>2</w>
+      <h>2</h>
     </coordinates>
     <panel_attributes>lw=0
 fontsize=12
