@@ -1,0 +1,3503 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <help_text/>
+  <zoom_level>1</zoom_level>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>869</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>HTTP Server
+REST
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,0,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>870</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>870</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+forward
+requests</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>879</x>
+      <y>196</y>
+      <w>9</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle resource
+CRUD
+operations
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>869</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Dispatcher
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>869</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Resource Storage
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,40,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>876</x>
+      <y>212</y>
+      <w>5</w>
+      <h>6</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+BREAD
+data
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;40.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>875</x>
+      <y>208</y>
+      <w>5</w>
+      <h>6</h>
+    </coordinates>
+    <panel_attributes>lt=)-</panel_attributes>
+    <additional_attributes>20.0;30.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>889</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>oneM2M
+Resource Classes
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Importer
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>855</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+add
+Resources
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>829</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Configuration
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>836</x>
+      <y>212</y>
+      <w>6</w>
+      <h>6</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+set/get
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;40.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>881</x>
+      <y>184</y>
+      <w>6</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>Flask
+waitress
+Requests
+transparency=0
+bg=light_gray
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>809</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Logging
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>816</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+info/debug
+warning/error
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>870</x>
+      <y>244</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Resources
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>870</x>
+      <y>248</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Identifiers
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>868</x>
+      <y>241</y>
+      <w>34</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>DB Tables
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>876</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>251</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Scripts
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>856</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>810</x>
+      <y>229</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Rotating Logs
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>817</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+*</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>816</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>871</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Mca / Mcc / Mcc'
+via http</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>829</x>
+      <y>231</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Configuration File
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>836</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>897</x>
+      <y>211</y>
+      <w>10</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+access resources
+&amp; managers
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>786</x>
+      <y>175</y>
+      <w>280</w>
+      <h>96</h>
+    </coordinates>
+    <panel_attributes>ACME CSE
+--
+
+layer=-2
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>810</x>
+      <y>233</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Console
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>809</x>
+      <y>228</y>
+      <w>16</w>
+      <h>9</h>
+    </coordinates>
+    <panel_attributes>transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>809</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Security Manager
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>812</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+check
+permissions
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>896</x>
+      <y>196</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle
+transit &amp;
+notification
+requests
+fontsize=8
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>837</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>857</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+*</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>877</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>884</x>
+      <y>217</y>
+      <w>7</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>lt=-
+stores
+fontsize=8
+</panel_attributes>
+    <additional_attributes>50.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>887</x>
+      <y>219</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+*</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>886</x>
+      <y>264</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>In PostgreSQL, memory
+or file system
+transparency=0
+fontsize=8
+bg=light_gray
+valign=center
+halign=center
+layer=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>820</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+access
+resources</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Notification Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,40,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>877</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=)-</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>879</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Notifications
+via http</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>857</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+add/del
+&amp; check
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>862</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+access
+resources</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>909</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>RemoteCSE Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,40,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>870</x>
+      <y>252</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Subscriptions
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>893</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+fontsize=8
+fontsize=8
+set/get
+&amp; mgmt</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>890</x>
+      <y>211</y>
+      <w>5</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;30.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>881</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+send
+requests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>850</x>
+      <y>196</y>
+      <w>9</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+send NOTIFY</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>892</x>
+      <y>157</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>WebUI
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>883</x>
+      <y>159</y>
+      <w>11</w>
+      <h>5</h>
+    </coordinates>
+    <panel_attributes>lt=)-</panel_attributes>
+    <additional_attributes>20.0;20.0;90.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>884</x>
+      <y>164</y>
+      <w>20</w>
+      <h>22</h>
+    </coordinates>
+    <panel_attributes>lt=-
+serves
+fontsize=8
+</panel_attributes>
+    <additional_attributes>160.0;10.0;160.0;200.0;10.0;200.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>884</x>
+      <y>157</y>
+      <w>5</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Mca
+via http</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>949</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Announcement
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,40,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>929</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Group
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>939</x>
+      <y>195</y>
+      <w>7</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>handle
+group
+operations
+lt=()-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>931</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+access
+resources
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>929</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Statistics
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>870</x>
+      <y>256</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>CSE Statistics
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>935</x>
+      <y>210</y>
+      <w>6</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+store
+stats
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>930</x>
+      <y>211</y>
+      <w>5</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+recv
+events
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>909</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Event Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,40,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>917</x>
+      <y>211</y>
+      <w>5</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+recv
+events
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>910</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+manage
+Event
+subscriptions
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>920</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fwd
+events
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>940</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+statistics
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>829</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Registration Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,40,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>832</x>
+      <y>196</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+register
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>838</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+access
+resources</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>969</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Validation
+Manager
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>976</x>
+      <y>211</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle
+validations
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>889</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Request
+Manager
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>889</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle 
+incomming &amp;
+outgoung
+CRUD requests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>950</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>handle
+resource
+announcements
+lt=()-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>912</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle
+remote
+CSE connections
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>957</x>
+      <y>194</y>
+      <w>10</w>
+      <h>9</h>
+    </coordinates>
+    <panel_attributes>remote
+resource
+announcements
+lt=)-
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>869</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+security &amp;
+validations
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>830</x>
+      <y>207</y>
+      <w>14</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>incl. resource expirations
+transparency=100
+lw=0
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>889</x>
+      <y>141</y>
+      <w>22</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>Web UI
+transparency=0
+layer=-2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>892</x>
+      <y>146</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>HTTP Server
+REST
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,0,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>895</x>
+      <y>153</y>
+      <w>5</w>
+      <h>6</h>
+    </coordinates>
+    <panel_attributes>lt=-
+serves
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;40.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>883</x>
+      <y>148</y>
+      <w>11</w>
+      <h>5</h>
+    </coordinates>
+    <panel_attributes>lt=)-</panel_attributes>
+    <additional_attributes>20.0;20.0;90.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>884</x>
+      <y>146</y>
+      <w>5</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Proxied
+Mca</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>902</x>
+      <y>153</y>
+      <w>8</w>
+      <h>6</h>
+    </coordinates>
+    <panel_attributes>lt=-
+Mca via proxy
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;40.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>870</x>
+      <y>260</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Batch Notifications
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>901</x>
+      <y>195</y>
+      <w>7</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+send
+requests
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>919</x>
+      <y>196</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+access
+resources</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>784</x>
+      <y>138</y>
+      <w>284</w>
+      <h>137</h>
+    </coordinates>
+    <panel_attributes>lw=0
+bg=white
+transparency=0
+layer=-3</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>821</x>
+      <y>222</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>rich
+transparency=0
+bg=light_gray
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>969</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>TimeSeries
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>970</x>
+      <y>195</y>
+      <w>7</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle new
+timeSeries
+instances
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>909</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Console
+(rich, minimal)
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>916</x>
+      <y>170</y>
+      <w>7</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+m1=handle\nuser input
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>918</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+various
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>977</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+send
+notifications
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>MQTT Client
+REST
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,0,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>850</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>850</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+forward
+requests</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>862</x>
+      <y>184</y>
+      <w>5</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Paho
+transparency=0
+bg=light_gray
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>851</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Mca / Mcc / Mcc'
+via MQTT</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>858</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=)-</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>860</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Notifications
+via MQTT</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>861</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+send
+requests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>949</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Script Manager
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>955</x>
+      <y>210</y>
+      <w>5</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+recv
+events
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>948</x>
+      <y>210</y>
+      <w>8</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+call service 
+functions
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>959</x>
+      <y>210</y>
+      <w>5</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+run
+scripts
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>880</x>
+      <y>169</y>
+      <w>7</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+</panel_attributes>
+    <additional_attributes>50.0;10.0;50.0;90.0;10.0;90.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>885</x>
+      <y>172</y>
+      <w>4</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Upper
+Tester</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>989</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Time
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>996</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+time
+related
+functions
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>949</x>
+      <y>229</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Scripts
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10
+customelement=
+drawArc(10,10,10,10,0,270,true) transparency=100 lw=1
+drawLine(16.5,14,20,15) lw=1
+drawLine(21.8,11.4,20,15) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>956</x>
+      <y>223</y>
+      <w>3</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8
+</panel_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>957</x>
+      <y>227</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+*</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>949</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Upper Tester
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>956</x>
+      <y>170</y>
+      <w>8</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+m1=Upper Tester\nrequests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>951</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+requests
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>959</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+scripts
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1016</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle
+semantic
+queries
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1009</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Semantic
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>929</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Text UI
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>940</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+logging
+events
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>931</x>
+      <y>187</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+requests
+resources
+scripts
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>936</x>
+      <y>170</y>
+      <w>7</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+m1=nuser input
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>886</x>
+      <y>244</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Actions
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>886</x>
+      <y>252</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Schedules
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>886</x>
+      <y>248</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Requests
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>848</x>
+      <y>228</y>
+      <w>18</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>Imports
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>231</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Attribute Policies
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>235</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>FlexContainer Policies
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>989</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Onboarding
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>996</x>
+      <y>211</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle
+onboarding
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1009</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Location
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1016</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle
+location
+updates
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1028</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Action
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1038</x>
+      <y>195</y>
+      <w>6</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+handle
+action
+updates
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1029</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+call service 
+functions
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>1006</x>
+      <y>203</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>rdflib
+transparency=0
+bg=light_gray
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>829</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>WebSocket
+Server/Client
+REST
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,0,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>843</x>
+      <y>184</y>
+      <w>4</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>WS
+transparency=0
+bg=light_gray
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>830</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>831</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Mca / Mcc / Mcc'
+via WS</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>838</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=)-</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>840</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Notifications
+via WS</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>841</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+  send
+  requests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>830</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+forward
+requests</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>868</x>
+      <y>228</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>TinyDB
+DB Binding
+(memory, fs)
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>886</x>
+      <y>228</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>PostgreSQL
+DB Binding
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>876</x>
+      <y>223</y>
+      <w>19</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8</panel_attributes>
+    <additional_attributes>170.0;50.0;170.0;30.0;10.0;30.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>879</x>
+      <y>228</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>893</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>876</x>
+      <y>235</y>
+      <w>11</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=..
+fontsize=8</panel_attributes>
+    <additional_attributes>90.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>884</x>
+      <y>235</y>
+      <w>11</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=..
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;60.0;90.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>809</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>CoAP
+Server/Client
+REST
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,0,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>820</x>
+      <y>186</y>
+      <w>8</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>CoAPthon3-
+ACME-CSE
+transparency=0
+bg=light_gray
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>811</x>
+      <y>169</y>
+      <w>3</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>812</x>
+      <y>172</y>
+      <w>8</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Mca / Mcc / Mcc'
+via CoAP</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>818</x>
+      <y>169</y>
+      <w>5</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=)-</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>821</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+  send
+  requests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>810</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+fontsize=8
+forward
+requests</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>820</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Notifications
+via CoAP</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>969</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Management API
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>976</x>
+      <y>170</y>
+      <w>8</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+m1=nmanagement\nrequests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>975</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+various
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>882</x>
+      <y>169</y>
+      <w>9</w>
+      <h>13</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+</panel_attributes>
+    <additional_attributes>70.0;10.0;70.0;100.0;10.0;100.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>889</x>
+      <y>172</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=8
+halign=left
+Management
+API</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1028</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Plugin
+Manager
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1025</x>
+      <y>223</y>
+      <w>13</w>
+      <h>11</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8
+</panel_attributes>
+    <additional_attributes>10.0;90.0;110.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1035</x>
+      <y>211</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+Lifecycle
+API
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>829</x>
+      <y>235</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Apache Zookeeper
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>828</x>
+      <y>228</y>
+      <w>18</w>
+      <h>15</h>
+    </coordinates>
+    <panel_attributes>Configurations
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>829</x>
+      <y>239</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Environment
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>988</x>
+      <y>180</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Structure API
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>990</x>
+      <y>187</y>
+      <w>7</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+requests
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>998</x>
+      <y>187</y>
+      <w>6</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+scripts
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;40.0;20.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>995</x>
+      <y>170</y>
+      <w>6</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+m1=structure\nrequests
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>870</x>
+      <y>264</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Child Resources
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>886</x>
+      <y>256</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Originators
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>886</x>
+      <y>260</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Structured IDs
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>239</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Resource Type Policies
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>243</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Enumerations
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>849</x>
+      <y>247</y>
+      <w>16</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>Configuration Docs
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>789</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>DAS Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>791</x>
+      <y>194</y>
+      <w>9</w>
+      <h>9</h>
+    </coordinates>
+    <panel_attributes>check
+permissions
+lt=)-
+fontsize=8</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>789</x>
+      <y>155</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Dynamic
+Authorization
+Server
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>792</x>
+      <y>162</y>
+      <w>10</w>
+      <h>9</h>
+    </coordinates>
+    <panel_attributes>Mca Notifications
+
+lt=()-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;70.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLPackage</id>
+    <coordinates>
+      <x>786</x>
+      <y>150</y>
+      <w>22</w>
+      <h>17</h>
+    </coordinates>
+    <panel_attributes>DAS
+transparency=0
+layer=-2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>792</x>
+      <y>167</y>
+      <w>6</w>
+      <h>31</h>
+    </coordinates>
+    <panel_attributes>consults
+lt=-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;290.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>800</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+check
+permissions
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>789</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Credential Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>796</x>
+      <y>211</y>
+      <w>8</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=()-
+check
+permissions
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>789</x>
+      <y>228</y>
+      <w>16</w>
+      <h>19</h>
+    </coordinates>
+    <panel_attributes>Credentials
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>790</x>
+      <y>231</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>certs/http_basic_auth.txt
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=8</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>790</x>
+      <y>235</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>certs/http_token_auth.txt
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=8</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>790</x>
+      <y>239</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>certs/ws_basic_auth.txt
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=8</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>790</x>
+      <y>243</y>
+      <w>14</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>certs/ws_token_auth.txt
+symbol=artifact
+halign=center
+layer=1
+transparency=0
+fontsize=8</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>796</x>
+      <y>223</y>
+      <w>3</w>
+      <h>7</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>797</x>
+      <y>226</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+*</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1047</x>
+      <y>201</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>TriggerRequest
+Manager
+symbol=component
+valign=center
+transparency=0
+customelement=
+drawArc(10,10,10,10,40,270,true) transparency=100
+drawLine(16.5,14,20,15)
+drawLine(21.8,11.4,20,15)
+
+drawArc(10,60,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,64,10,62) lw=1
+drawLine(18,64,18,62) lw=1 
+drawLine(10,62,18,62) lw=1
+drawLine(12,62,12,58) lw=1
+drawLine(16,62,16,58) lw=1
+drawLine(14,68,14,71) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1049</x>
+      <y>195</y>
+      <w>8</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+call service 
+functions
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1056</x>
+      <y>195</y>
+      <w>9</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes> handle trigger
+ requests
+lt=()-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1047</x>
+      <y>216</y>
+      <w>16</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>Interceptor
+Manager
+symbol=component
+valign=center
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1056</x>
+      <y>210</y>
+      <w>7</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes> intercept
+ requests
+lt=()-
+fontsize=8</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1049</x>
+      <y>210</y>
+      <w>8</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>lt=)-
+ call plugin
+ functions
+fontsize=8
+</panel_attributes>
+    <additional_attributes>20.0;20.0;20.0;60.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1017</x>
+      <y>232</y>
+      <w>18</w>
+      <h>17</h>
+    </coordinates>
+    <panel_attributes>Core Plugins
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1018</x>
+      <y>235</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>Core Plugin
+symbol=component
+halign=center
+layer=1
+transparency=0
+fontsize=10
+customelement=
+drawArc(10,20,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,24,10,22) lw=1
+drawLine(18,24,18,22) lw=1 
+drawLine(10,22,18,22) lw=1
+drawLine(12,22,12,18) lw=1
+drawLine(16,22,16,18) lw=1
+drawLine(14,28,14,31) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1019</x>
+      <y>236</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>transparency=0
+layer=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1018</x>
+      <y>242</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>Core
+Interceptor Plugin
+symbol=component
+halign=center
+layer=1
+transparency=0
+fontsize=10
+customelement=
+drawArc(10,20,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,24,10,22) lw=1
+drawLine(18,24,18,22) lw=1 
+drawLine(10,22,18,22) lw=1
+drawLine(12,22,12,18) lw=1
+drawLine(16,22,16,18) lw=1
+drawLine(14,28,14,31) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1019</x>
+      <y>243</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>transparency=0
+layer=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1037</x>
+      <y>232</y>
+      <w>18</w>
+      <h>17</h>
+    </coordinates>
+    <panel_attributes>User Provided Plugins
+transparency=0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1035</x>
+      <y>223</y>
+      <w>13</w>
+      <h>11</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fontsize=8
+</panel_attributes>
+    <additional_attributes>110.0;90.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1038</x>
+      <y>235</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>User Plugin
+symbol=component
+halign=center
+layer=1
+transparency=0
+fontsize=10
+customelement=
+drawArc(10,20,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,24,10,22) lw=1
+drawLine(18,24,18,22) lw=1 
+drawLine(10,22,18,22) lw=1
+drawLine(12,22,12,18) lw=1
+drawLine(16,22,16,18) lw=1
+drawLine(14,28,14,31) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1039</x>
+      <y>236</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>transparency=0
+layer=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1038</x>
+      <y>242</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>User
+Interceptor Plugin
+symbol=component
+halign=center
+layer=1
+transparency=0
+fontsize=10
+customelement=
+drawArc(10,20,8,8,180,180,true) transparency=100 lw=1
+drawLine(10,24,10,22) lw=1
+drawLine(18,24,18,22) lw=1 
+drawLine(10,22,18,22) lw=1
+drawLine(12,22,12,18) lw=1
+drawLine(16,22,16,18) lw=1
+drawLine(14,28,14,31) lw=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1039</x>
+      <y>243</y>
+      <w>15</w>
+      <h>4</h>
+    </coordinates>
+    <panel_attributes>transparency=0
+layer=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>1006</x>
+      <y>218</y>
+      <w>6</w>
+      <h>3</h>
+    </coordinates>
+    <panel_attributes>shapely
+transparency=0
+bg=light_gray
+valign=center
+halign=center
+layer=1
+fontsize=10</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1025</x>
+      <y>230</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+*
+layer=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1045</x>
+      <y>230</y>
+      <w>2</w>
+      <h>2</h>
+    </coordinates>
+    <panel_attributes>lw=0
+fontsize=12
+*
+layer=1</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
